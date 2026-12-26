@@ -1127,9 +1127,9 @@ h2{margin-bottom:8px}
 <script>
 (function(){var amt=25,box=document.getElementById("couponAmt");if(!box)return;
 box.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;amt=b.dataset.amt;[].forEach.call(box.children,function(x){x.classList.toggle("sel",x===b)});document.getElementById("couponBuy").textContent="Buy US$"+amt+" coupon (Demo)";document.getElementById("ticketAmt").textContent="US$"+amt;});
-document.getElementById("couponBuy").onclick=function(){document.getElementById("couponBuyMsg").textContent="Demo: US$"+amt+" coupon checkout Gumroad / Ko-fi par live hoga. Code email par milega.";};
-document.getElementById("redeemBtn").onclick=function(){var c=document.getElementById("redeemCode").value.trim().toUpperCase(),m=document.getElementById("redeemMsg");if(!c){m.textContent="Pehle coupon code likho.";return;}m.textContent=(c==="CALM10")?"✅ Demo code sahi hai: 10% off checkout par lagega.":"Demo: ye code live shop par check hoga — "+c;};
-document.getElementById("balBtn").onclick=function(){var c=document.getElementById("balCode").value.trim(),e=document.getElementById("balEmail").value.trim(),m=document.getElementById("balMsg");if(!c||!e){m.textContent="Coupon code aur email dono likho.";return;}m.textContent="Demo: balance check live hone par yahan remaining balance + expiry dikhega.";};
+document.getElementById("couponBuy").onclick=function(){document.getElementById("couponBuyMsg").textContent="Demo: US$"+amt+" coupon checkout opens on Gumroad / Ko-fi. Your code arrives by email.";};
+document.getElementById("redeemBtn").onclick=function(){var c=document.getElementById("redeemCode").value.trim().toUpperCase(),m=document.getElementById("redeemMsg");if(!c){m.textContent="Please enter your coupon code first.";return;}m.textContent=(c==="CALM10")?"✅ Demo code accepted: 10% off applies at checkout.":"Demo: this code will be checked in the live shop — "+c;};
+document.getElementById("balBtn").onclick=function(){var c=document.getElementById("balCode").value.trim(),e=document.getElementById("balEmail").value.trim(),m=document.getElementById("balMsg");if(!c||!e){m.textContent="Please enter both your coupon code and email.";return;}m.textContent="Demo: once balance check is live, your remaining balance and expiry will show here.";};
 })();
 </script>
 </body></html>
