@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://calmtoolsstudio.github.io/sitemap.xml
