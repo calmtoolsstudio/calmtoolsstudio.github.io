@@ -877,7 +877,7 @@ h2{margin-bottom:8px}
  addEventListener("scroll",function(){topBtn.classList.toggle("show",scrollY>700)},{passive:true});
  topBtn.addEventListener("click",function(){scrollTo({top:0,behavior:"smooth"})});
  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}})},{threshold:.1});
- els.forEach(function(el){io.observe(el)});
+ document.querySelectorAll("section,.pcard,.cat-card").forEach(function(el){io.observe(el)});
 })();
 
 
@@ -1132,6 +1132,30 @@ box.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)
 document.getElementById("couponBuy").onclick=function(){document.getElementById("couponBuyMsg").textContent="Demo: US$"+amt+" coupon checkout opens on Gumroad / Ko-fi. Your code arrives by email.";};
 document.getElementById("redeemBtn").onclick=function(){var c=document.getElementById("redeemCode").value.trim().toUpperCase(),m=document.getElementById("redeemMsg");if(!c){m.textContent="Please enter your coupon code first.";return;}m.textContent=(c==="CALM10")?"✅ Demo code accepted: 10% off applies at checkout.":"Demo: this code will be checked in the live shop — "+c;};
 document.getElementById("balBtn").onclick=function(){var c=document.getElementById("balCode").value.trim(),e=document.getElementById("balEmail").value.trim(),m=document.getElementById("balMsg");if(!c||!e){m.textContent="Please enter both your coupon code and email.";return;}m.textContent="Demo: once balance check is live, your remaining balance and expiry will show here.";};
+})();
+</script>
+<script>
+(function(){
+ function fresh(id){var el=document.getElementById(id);if(!el)return null;var c=el.cloneNode(true);el.parentNode.replaceChild(c,el);return c}
+ var chat=document.getElementById("aiChat");
+ function reply(q){var t=q.toLowerCase(),a;
+  if(t.indexOf("bundle")>-1||t.indexOf("both")>-1)a="Best value: the <b>Bundle</b> US$24.99. <a href='https://ko-fi.com/s/0d6c8f84f5' target='_blank'><b>Get the bundle</b></a>";
+  else if(t.indexOf("habit")>-1||t.indexOf("budget")>-1||t.indexOf("save")>-1)a="Take the <b>Habit + Budget Planner</b> US$9.99. <a href='https://ko-fi.com/s/d38aa0f1a8' target='_blank'><b>Get it here</b></a>";
+  else if(t.indexOf("business")>-1||t.indexOf("invoice")>-1||t.indexOf("money")>-1||t.indexOf("profit")>-1)a="Take the <b>Small Business Bookkeeping Kit</b> US$19. <a href='https://ko-fi.com/s/3e4653e7c4' target='_blank'><b>Get it here</b></a>";
+  else a="Tell me: <b>business money</b>, <b>habits</b> or <b>budget</b>?";
+  var me=document.createElement("div");me.className="ai-msg me";me.textContent=q;chat.appendChild(me);
+  var w=document.createElement("div");w.className="ai-msg";w.innerHTML=a;chat.appendChild(w);w.scrollIntoView({behavior:"smooth",block:"nearest"});}
+ var send=fresh("aiSend"),txt=document.getElementById("aiText");
+ if(send)send.addEventListener("click",function(){var v=txt.value.trim();if(v){reply(v);txt.value=""}});
+ if(txt)txt.addEventListener("keydown",function(e){if(e.key==="Enter"&&send)send.click()});
+ document.querySelectorAll(".ai-chip").forEach(function(b){var c=b.cloneNode(true);b.parentNode.replaceChild(c,b);c.addEventListener("click",function(){reply(c.dataset.q)})});
+ var fl=fresh("aiFloat");
+ if(fl)fl.addEventListener("click",function(){document.getElementById("ai").scrollIntoView({behavior:"smooth"});setTimeout(function(){txt.focus()},600)});
+ var modal=document.getElementById("loginModal"),lb=fresh("loginBtn"),lc=fresh("loginClose"),lg=fresh("loginGo");
+ if(lb)lb.addEventListener("click",function(){modal.classList.add("open")});
+ if(lc)lc.addEventListener("click",function(){modal.classList.remove("open")});
+ if(modal)modal.addEventListener("click",function(e){if(e.target===modal)modal.classList.remove("open")});
+ if(lg)lg.addEventListener("click",function(){var n=document.getElementById("loginName").value.trim()||"Friend";lb.textContent="\u{1F464} Hi, "+n;modal.classList.remove("open")});
 })();
 </script>
 </body></html>
