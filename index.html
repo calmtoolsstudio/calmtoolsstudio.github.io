@@ -475,6 +475,7 @@ h2{margin-bottom:8px}
 </span></span><span class="cur-bar"><button class="cur-btn active" data-cur="USD">US$</button><button class="cur-btn" data-cur="EUR">€</button><button class="cur-btn" data-cur="GBP">£</button></span><a href="#products">Products</a><a href="#stores">Stores</a><a href="#faq">FAQ</a></div>
 </div></nav>
 
+<div style="background:#17202b;color:#fff;text-align:center;padding:12px 16px;font-weight:900;font-size:17px">🎉 New here? Get <span style="color:#f5c044">20% OFF</span> your first order — use code <span style="background:#f5c044;color:#17202b;padding:2px 10px;border-radius:999px">WELCOME20</span> at Gumroad checkout · Offer ends 6 January 2027</div>
 <header class="hero"><div class="wrap"><div class="hero-grid"><div>
 <span class="badge">INSTANT DOWNLOAD · NO SUBSCRIPTION</span>
 <h1>Money, <span class="hl">sorted.</span><br>Planning, <span class="teal">sorted.</span></h1>
@@ -797,6 +798,42 @@ h2{margin-bottom:8px}
 <p style="color:#f5c044;font-weight:950">🌍 Visitors from around the world</p>
 </div>
 </div></section></div></div></footer>
+<button id="topBtn" aria-label="Back to top">↑</button><div id="toast">Demo link — real store link goes live after login</div>
+<div id="livePopup"><b id="popTitle">🔔 New product alert (Demo)</b><span id="popText">Bundle offer added — both templates together, save US$4.</span></div><div class="cart-bar" id="cartBar">🛒 Cart: <span id="cartCount">0</span> item</div>
+<div class="modal-bg" id="loginModal"><div class="modal">
+<div style="font-size:56px">👤</div><h3 style="font-size:28px;margin:10px 0">Your account</h3>
+<p style="font-weight:650">Login to see your cart, wishlist, downloads and offers made only for you. Demo login — real account system connects after launch.</p>
+<input id="loginName" placeholder="Your name">
+<input id="loginEmail" type="email" placeholder="Your email">
+<button class="btn main" id="loginGo" style="width:100%">Login (Demo)</button>
+<p style="margin-top:16px"><button class="chip" id="loginClose">Close</button></p>
+</div></div>
+
+<div class="page-view" id="productPage"><div class="page-inner">
+<button class="chip" id="pageBack">← Back to all products</button>
+<div class="page-grid">
+<div class="page-art" id="pageArt">📊</div>
+<div class="page-info">
+<span class="cat-tag" id="pageTag">Business</span>
+<h2 id="pageTitle" style="display:block">Product</h2>
+<p class="cat-price" id="pagePrice">US$19</p>
+<p id="pageDesc" style="font-weight:650"></p>
+<ul>
+<li>✅ Instant download after payment</li>
+<li>✅ Excel + Google Sheets / printable PDF</li>
+<li>✅ Free lifetime updates</li>
+<li>✅ Works worldwide, no subscription</li>
+</ul>
+<p><a class="btn main" href="https://calmtoolsstudio.gumroad.com" target="_blank" rel="noopener">Buy on Gumroad (Demo)</a></p>
+<p style="margin-top:14px"><button class="chip" id="pageNotify">🔔 Notify me when live</button>
+<button class="chip" id="pageWish">♡ Wishlist</button></p>
+</div></div>
+<h3 style="margin-top:36px;font-size:26px">💡 You may also like</h3><div class="related-grid" id="relatedGrid"></div>
+<div class="quote-box" style="margin-top:36px;text-align:left">
+<h3>⭐ Demo review</h3><p style="font-weight:700;margin-top:10px">"Simple, clear and actually useful. Set up in minutes." — Demo review, real reviews after launch.</p>
+</div>
+</div></div>
+<button id="aiFloat"><span class="face">🤖</span>Ask AI</button>
 <script>
 (function(){
  var stores=[["Gumroad","Digital store","https://calmtoolsstudio.gumroad.com","#0e7c7b"],["Payhip","Digital store","https://payhip.com/calmtoolsstudio","#2563eb"],["Ko-fi","Shop & support","https://ko-fi.com/calmtoolsstudio","#c2185b"],["Creative Fabrica","Design assets","https://www.creativefabrica.com","#b45309"],["Design Bundles","Design assets","https://designbundles.net","#3b2f63"],["Envato","Templates","https://envato.com","#2e7d32"],["Amazon KDP","Books & planners","https://kdp.amazon.com","#e65100"],["Canva Creators","Templates","https://www.canva.com/creators","#7b1fa2"],["Adobe Stock","Stock assets","https://stock.adobe.com","#c62828"],["Freepik","Design assets","https://www.freepik.com","#1565c0"],["Redbubble","Art & merch","https://www.redbubble.com/people/calmtoolsstudio/shop","#d32f2f"],["TeePublic","T-shirts","https://www.teepublic.com/user/calmtoolsstudio","#00838f"],["Zazzle","Custom products","https://www.zazzle.com/store/calmtoolsstudio","#4e342e"],["Society6","Wall art","https://society6.com","#37474f"],["Spreadshirt","Apparel","https://calmtoolsstudio.myspreadshop.com/","#00695c"],["Threadless","Artist merch","https://calmtoolsstudio.threadless.com","#283593"],["Displate","Metal posters","https://displate.com/calmtoolsstudio","#4527a0"],["Fine Art America","Art prints","https://fineartamerica.com","#6a1b9a"],["Spoonflower","Fabric","https://www.spoonflower.com","#558b2f"],["Amazon Merch","Apparel","https://merch.amazon.com","#ef6c00"],["Pinterest","Daily pins","https://www.pinterest.com/calmtoolsstudio/","#b71c1c"]];
@@ -925,10 +962,10 @@ h2{margin-bottom:8px}
  var aiChat=document.getElementById("aiChat");
  function aiReply(q){
    var s=q.toLowerCase(),ans;
-   if(s.indexOf("both")>-1||s.indexOf("bundle")>-1)ans="🎁 Best value: the <b>Bundle</b> — Bookkeeping Kit + Habit & Budget Planner together for <b>US$24.99</b>. Scroll to the bundle section above!";
-   else if(s.indexOf("habit")>-1||s.indexOf("routine")>-1)ans="🌱 For habits, take the <b>Habit + Budget Planner</b> (US$9.99) — monthly habit tracker, weekly planner and a 30-day challenge, printable PDF.";
+   if(s.indexOf("both")>-1||s.indexOf("bundle")>-1)ans="🎁 Best value: the <b>Bundle</b> — Bookkeeping Kit + Habit & Budget Planner together for <b>US$24.99</b>. <a href='https://ko-fi.com/s/0d6c8f84f5' target='_blank' rel='noopener'><b>Get the bundle</b></a>";
+   else if(s.indexOf("habit")>-1||s.indexOf("routine")>-1)ans="🌱 For habits, take the <b>Habit + Budget Planner</b> (US$9.99) — monthly habit tracker, weekly planner and a 30-day challenge, printable PDF. <a href='https://ko-fi.com/s/d38aa0f1a8' target='_blank' rel='noopener'><b>Get it here</b></a>";
    else if(s.indexOf("budget")>-1||s.indexOf("save")>-1||s.indexOf("saving")>-1)ans="💰 For budgeting, the <b>Habit + Budget Planner</b> (US$9.99) has a monthly budget + savings tracker. Running a business too? The bundle saves you US$4.";
-   else if(s.indexOf("business")>-1||s.indexOf("shop")>-1||s.indexOf("invoice")>-1||s.indexOf("money")>-1||s.indexOf("profit")>-1)ans="💼 For business money, take the <b>Small Business Bookkeeping Kit</b> (US$19) — income, expenses, invoices and profit dashboard in Excel + Google Sheets. Try the profit calculator on this page!";
+   else if(s.indexOf("business")>-1||s.indexOf("shop")>-1||s.indexOf("invoice")>-1||s.indexOf("money")>-1||s.indexOf("profit")>-1)ans="💼 For business money, take the <b>Small Business Bookkeeping Kit</b> (US$19) — income, expenses, invoices and profit dashboard in Excel + Google Sheets. <a href='https://ko-fi.com/s/3e4653e7c4' target='_blank' rel='noopener'><b>Get it here</b></a>";
    else ans="I can help with <b>business money</b>, <b>habits</b> or <b>budget</b>. Tap a button above, or tell me a little more 🙂";
    var me=document.createElement("div");me.className="ai-msg me";me.textContent=q;aiChat.appendChild(me);
    var wait=document.createElement("div");wait.className="ai-msg";wait.innerHTML='<span class="typing">🤖 thinking…</span>';aiChat.appendChild(wait);
@@ -938,6 +975,7 @@ h2{margin-bottom:8px}
  document.getElementById("aiSend").addEventListener("click",function(){
    var v=document.getElementById("aiText").value.trim();if(v){aiReply(v);document.getElementById("aiText").value=""}});
  document.getElementById("aiText").addEventListener("keydown",function(e){if(e.key==="Enter")document.getElementById("aiSend").click()});
+ document.getElementById("aiFloat").addEventListener("click",function(){document.getElementById("ai").scrollIntoView({behavior:"smooth"});setTimeout(function(){document.getElementById("aiText").focus()},600)});
 
  // notifications
  var bellCount=document.getElementById("bellCount");
@@ -1004,7 +1042,7 @@ h2{margin-bottom:8px}
  document.querySelectorAll(".cat-notify").forEach(function(b){b.addEventListener("click",function(){
    b.textContent="✅ You will be notified";
    var toast=document.getElementById("toast");
-   toast.textContent="🔔 Notification set — product live hote hi user ko alert jayega (Demo)";
+   toast.textContent="🔔 Notification set — product launch alert set (Demo)";
    toast.classList.add("show");setTimeout(function(){toast.classList.remove("show")},2800);})});
 
  // login demo
@@ -1088,42 +1126,6 @@ h2{margin-bottom:8px}
    card.addEventListener("click",function(e){
      if(e.target.closest(".cat-notify"))return;openProduct(card);});});
 </script>
-<button id="topBtn" aria-label="Back to top">↑</button><div id="toast">Demo link — real store link goes live after login</div>
-<div id="livePopup"><b id="popTitle">🔔 New product alert (Demo)</b><span id="popText">Bundle offer added — both templates together, save US$4.</span></div><div class="cart-bar" id="cartBar">🛒 Cart: <span id="cartCount">0</span> item</div>
-<div class="modal-bg" id="loginModal"><div class="modal">
-<div style="font-size:56px">👤</div><h3 style="font-size:28px;margin:10px 0">Your account</h3>
-<p style="font-weight:650">Login to see your cart, wishlist, downloads and offers made only for you. Demo login — real account system connects after launch.</p>
-<input id="loginName" placeholder="Your name">
-<input id="loginEmail" type="email" placeholder="Your email">
-<button class="btn main" id="loginGo" style="width:100%">Login (Demo)</button>
-<p style="margin-top:16px"><button class="chip" id="loginClose">Close</button></p>
-</div></div>
-
-<div class="page-view" id="productPage"><div class="page-inner">
-<button class="chip" id="pageBack">← Back to all products</button>
-<div class="page-grid">
-<div class="page-art" id="pageArt">📊</div>
-<div class="page-info">
-<span class="cat-tag" id="pageTag">Business</span>
-<h2 id="pageTitle" style="display:block">Product</h2>
-<p class="cat-price" id="pagePrice">US$19</p>
-<p id="pageDesc" style="font-weight:650"></p>
-<ul>
-<li>✅ Instant download after payment</li>
-<li>✅ Excel + Google Sheets / printable PDF</li>
-<li>✅ Free lifetime updates</li>
-<li>✅ Works worldwide, no subscription</li>
-</ul>
-<p><a class="btn main" href="https://calmtoolsstudio.gumroad.com" target="_blank" rel="noopener">Buy on Gumroad (Demo)</a></p>
-<p style="margin-top:14px"><button class="chip" id="pageNotify">🔔 Notify me when live</button>
-<button class="chip" id="pageWish">♡ Wishlist</button></p>
-</div></div>
-<h3 style="margin-top:36px;font-size:26px">💡 You may also like</h3><div class="related-grid" id="relatedGrid"></div>
-<div class="quote-box" style="margin-top:36px;text-align:left">
-<h3>⭐ Demo review</h3><p style="font-weight:700;margin-top:10px">"Simple, clear and actually useful. Set up in minutes." — Demo review, real reviews after launch.</p>
-</div>
-</div></div>
-<button id="aiFloat"><span class="face">🤖</span>Ask AI</button>
 <script>
 (function(){var amt=25,box=document.getElementById("couponAmt");if(!box)return;
 box.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;amt=b.dataset.amt;[].forEach.call(box.children,function(x){x.classList.toggle("sel",x===b)});document.getElementById("couponBuy").textContent="Buy US$"+amt+" coupon (Demo)";document.getElementById("ticketAmt").textContent="US$"+amt;});
