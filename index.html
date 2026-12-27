@@ -1156,6 +1156,10 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
  if(lc)lc.addEventListener("click",function(){modal.classList.remove("open")});
  if(modal)modal.addEventListener("click",function(e){if(e.target===modal)modal.classList.remove("open")});
  if(lg)lg.addEventListener("click",function(){var n=document.getElementById("loginName").value.trim()||"Friend";lb.textContent="\u{1F464} Hi, "+n;modal.classList.remove("open")});
+ var bell=fresh("bellBtn"),panel=document.getElementById("notifPanel");
+ if(bell&&panel)bell.addEventListener("click",function(){panel.classList.toggle("open");var c=document.getElementById("bellCount");if(c)c.style.display="none"});
+ var rates={USD:["US$",1],EUR:["\u20AC",0.92],GBP:["\u00A3",0.79]};
+ document.querySelectorAll(".cur-btn").forEach(function(b){var c=b.cloneNode(true);b.parentNode.replaceChild(c,b);c.addEventListener("click",function(){document.querySelectorAll(".cur-btn").forEach(function(x){x.classList.remove("active")});c.classList.add("active");var r=rates[c.dataset.cur];if(!r)return;document.querySelectorAll(".price-val").forEach(function(p){var v=parseFloat(p.dataset.usd)*r[1];p.textContent=r[0]+v.toFixed(2)})})});
 })();
 </script>
 </body></html>
