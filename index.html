@@ -596,6 +596,19 @@ h2{margin-bottom:8px}
 <div style="text-align:center"><div class="cat-price"><span class="price-val" data-usd="19">US$19</span></div>
 <a class="btn main" href="https://calmtoolsstudio.gumroad.com/l/small-business-bookkeeping" target="_blank" rel="noopener">Buy bestseller</a></div>
 </div></div></section>
+<section id="segments" style="padding-top:10px"><div class="wrap">
+<h2>🛍️ Shop by category</h2><p class="sub">Cards, stickers, e-books, planners and merch — tap a category, tap a design, buy it.</p>
+<div id="segBtns" style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0"></div>
+<div id="segGrid" class="cat-grid"></div>
+</div></section>
+<div id="segPage" class="page-view"><div class="page-inner">
+<button class="btn main" id="segBack">← Back</button>
+<div id="segArt" style="font-size:90px;text-align:center;padding:30px"></div>
+<h2 id="segTitle"></h2><p class="sub" id="segDesc"></p>
+<p id="segPrice" style="font-weight:950;font-size:24px"></p>
+<p id="segBuy"></p>
+<h3 style="margin-top:24px">More in this category</h3><div id="segMore" class="cat-grid"></div>
+</div></div>
 <section id="catalog" style="padding-top:10px"><div class="wrap">
 <h2>🛍️ All products</h2><p class="sub">2 products ready, more coming. This catalog grows automatically as we add listings — search, filter and sort stay fast even with 100+ products.</p>
 <div class="cat-tools">
@@ -1189,6 +1202,41 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
  if(bell&&panel)bell.addEventListener("click",function(){panel.classList.toggle("open");var c=document.getElementById("bellCount");if(c)c.style.display="none"});
  var rates={USD:["US$",1],EUR:["\u20AC",0.92],GBP:["\u00A3",0.79]};
  document.querySelectorAll(".cur-btn").forEach(function(b){var c=b.cloneNode(true);b.parentNode.replaceChild(c,b);c.addEventListener("click",function(){document.querySelectorAll(".cur-btn").forEach(function(x){x.classList.remove("active")});c.classList.add("active");var r=rates[c.dataset.cur];if(!r)return;document.querySelectorAll(".price-val").forEach(function(p){var v=parseFloat(p.dataset.usd)*r[1];p.textContent=r[0]+v.toFixed(2)})})});
+})();
+</script>
+<script>
+(function(){
+var items=[
+ {c:"E-books",i:"📕",t:"Habit + Budget Planner eBook",d:"7-page printable planner PDF: habit tracker, weekly planner, budget, savings, no-spend challenge.",p:"US$9.99",u:"https://ko-fi.com/s/d38aa0f1a8",s:"Buy on Ko-fi"},
+ {c:"E-books",i:"📗",t:"Small Business Bookkeeping Guide + Spreadsheet",d:"Income, expenses, invoices and profit dashboard for Excel + Google Sheets.",p:"US$19",u:"https://ko-fi.com/s/3e4653e7c4",s:"Buy on Ko-fi"},
+ {c:"E-books",i:"📘",t:"Calm Money Bundle",d:"Planner eBook + Bookkeeping spreadsheet together, save US$4.",p:"US$24.99",u:"https://ko-fi.com/s/0d6c8f84f5",s:"Buy on Ko-fi"},
+ {c:"Cards",i:"💌",t:"Small Steps Every Day Card",d:"Minimal motivational typography design on cards, posters and more.",p:"From store",u:"https://www.zazzle.com/store/calmtoolsstudio",s:"Shop on Zazzle"},
+ {c:"Cards",i:"💌",t:"Better Days Calmer Money Card",d:"Calm budget planner typography design.",p:"From store",u:"https://www.zazzle.com/store/calmtoolsstudio",s:"Shop on Zazzle"},
+ {c:"Stickers",i:"⭐",t:"Plan It. Do It. Sticker",d:"Planner typography sticker and merch design.",p:"From store",u:"https://www.teepublic.com/user/calmtoolsstudio",s:"Shop on TeePublic"},
+ {c:"Stickers",i:"⭐",t:"Save A Little Every Week Sticker",d:"Savings typography sticker design.",p:"From store",u:"https://www.teepublic.com/user/calmtoolsstudio",s:"Shop on TeePublic"},
+ {c:"Merch",i:"👕",t:"Money, Sorted. T-Shirt",d:"Funny bookkeeper typography on tees, mugs and more.",p:"From store",u:"https://calmtoolsstudio.threadless.com",s:"Shop on Threadless"},
+ {c:"Merch",i:"👕",t:"Small Steps Every Day Tee",d:"Motivational minimal design on apparel and home items.",p:"From store",u:"https://calmtoolsstudio.myspreadshop.com/",s:"Shop on Spreadshirt"},
+ {c:"Wall Art",i:"🖼️",t:"Small Steps Every Day Poster",d:"Minimal motivational poster design.",p:"From store",u:"https://displate.com/calmtoolsstudio",s:"Shop on Displate"},
+ {c:"Wall Art",i:"🖼️",t:"Better Days Calmer Money Poster",d:"Calm money typography wall art.",p:"From store",u:"https://displate.com/calmtoolsstudio",s:"Shop on Displate"}
+];
+items.sort(function(){return Math.random()-0.5});
+var cats=["All","Cards","Stickers","E-books","Merch","Wall Art"],cur="All";
+var btns=document.getElementById("segBtns"),grid=document.getElementById("segGrid");
+function card(it){var b=document.createElement("button");b.className="cat-card";b.style.textAlign="left";b.style.cursor="pointer";
+ b.innerHTML="<div style='font-size:44px'>"+it.i+"</div><span class='cat-tag'>"+it.c+"</span><h3>"+it.t+"</h3><div class='cat-price'>"+it.p+"</div>";
+ b.addEventListener("click",function(){openSeg(it)});return b}
+function render(){grid.innerHTML="";items.filter(function(x){return cur==="All"||x.c===cur}).forEach(function(x){grid.appendChild(card(x))});
+ btns.innerHTML="";cats.forEach(function(c){var b=document.createElement("button");b.className="chip"+(c===cur?" active":"");b.textContent=c;
+  b.addEventListener("click",function(){cur=c;render()});btns.appendChild(b)})}
+function openSeg(it){document.getElementById("segArt").textContent=it.i;
+ document.getElementById("segTitle").textContent=it.t;document.getElementById("segDesc").textContent=it.d;
+ document.getElementById("segPrice").textContent=it.p;
+ document.getElementById("segBuy").innerHTML="<a class='btn main' target='_blank' rel='noopener' href='"+it.u+"'>"+it.s+"</a>";
+ var m=document.getElementById("segMore");m.innerHTML="";
+ items.filter(function(x){return x.c===it.c&&x.t!==it.t}).forEach(function(x){m.appendChild(card(x))});
+ var pg=document.getElementById("segPage");pg.classList.add("open");pg.scrollTop=0;document.body.style.overflow="hidden"}
+document.getElementById("segBack").addEventListener("click",function(){document.getElementById("segPage").classList.remove("open");document.body.style.overflow=""});
+render();
 })();
 </script>
 </body></html>
