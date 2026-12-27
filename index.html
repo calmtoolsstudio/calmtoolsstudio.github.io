@@ -1019,7 +1019,7 @@ h2{margin-bottom:8px}
  // newsletter demo form
  document.getElementById("newsForm").addEventListener("submit",function(e){e.preventDefault();
    var em=document.getElementById("newsEmail").value;
-   document.getElementById("newsMsg").textContent="✅ Thanks! "+em+" is on the list.";});
+   fetch("https://skeozaukgdkmnmbdqkac.supabase.co/rest/v1/subscribers",{method:"POST",headers:{"apikey":"sb_publishable_xSUFKzml7Z5itMlFGi1bHA_JreiebYm","Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({email:em})}).then(function(r){document.getElementById("newsMsg").textContent=r.ok||r.status===409?"✅ Thanks! "+em+" is on the list.":"Please try again."}).catch(function(){document.getElementById("newsMsg").textContent="Please try again."});});
  // copy link
  document.getElementById("copyLink").addEventListener("click",function(){
    if(navigator.clipboard)navigator.clipboard.writeText(location.href);
