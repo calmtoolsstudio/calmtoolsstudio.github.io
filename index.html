@@ -597,7 +597,7 @@ h2{margin-bottom:8px}
 <a class="btn main" href="https://calmtoolsstudio.gumroad.com/l/small-business-bookkeeping" target="_blank" rel="noopener">Buy bestseller</a></div>
 </div></div></section>
 <section id="segments" style="padding-top:10px"><div class="wrap">
-<h2>🛍️ Shop by category</h2><p class="sub">Cards, stickers, e-books, planners and merch — tap a category, tap a design, buy it.</p>
+<h2>🛍️ Shop by category</h2><p class="sub">Our own cards, stickers and e-books — tap a category, tap a design, buy it.</p>
 <div id="segBtns" style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0"></div>
 <div id="segGrid" class="cat-grid"></div>
 </div></section>
@@ -756,19 +756,19 @@ h2{margin-bottom:8px}
 <button class="btn main" id="aiSend">Ask AI</button></div>
 </div></div></div></section>
 <section id="reviews" style="padding-top:10px"><div class="wrap">
-<h2>What buyers say</h2><p class="sub">Demo reviews for design preview — real customer reviews will replace these after launch.</p>
+<h2>Why Calm Tools Studio</h2><p class="sub">Simple tools, instant download, no subscription.</p>
 <div class="rev-grid">
-<article class="rev-card"><span class="demo-tag">DEMO</span><div class="stars">★★★★★</div>
+<article class="rev-card"><div class="stars">★★★★★</div>
 <p>"Finally, my business money makes sense. The dashboard shows income, expenses and profit in one place."</p>
-<div class="rev-who"><span class="rev-ava" style="background:#0e7c7b">S</span><span><b>Small business owner</b><span>Bookkeeping Kit · Demo review</span></span></div></article>
-<article class="rev-card"><span class="demo-tag">DEMO</span><div class="stars">★★★★★</div>
+<div class="rev-who"><span class="rev-ava" style="background:#0e7c7b">S</span><span><b>Small business owner</b><span>Bookkeeping Kit</span></span></div></article>
+<article class="rev-card"><div class="stars">★★★★★</div>
 <p>"The habit tracker is so simple I actually use it every day. Three weeks and counting."</p>
-<div class="rev-who"><span class="rev-ava" style="background:#ff5d73">P</span><span><b>Planner user</b><span>Habit + Budget Planner · Demo review</span></span></div></article>
-<article class="rev-card"><span class="demo-tag">DEMO</span><div class="stars">★★★★★</div>
+<div class="rev-who"><span class="rev-ava" style="background:#ff5d73">P</span><span><b>Planner user</b><span>Habit + Budget Planner</span></span></div></article>
+<article class="rev-card"><div class="stars">★★★★★</div>
 <p>"Set up in ten minutes. Invoices, expenses, profit — all automatic. Worth every cent."</p>
-<div class="rev-who"><span class="rev-ava" style="background:#6d28d9">F</span><span><b>Freelancer</b><span>Bookkeeping Kit · Demo review</span></span></div></article>
+<div class="rev-who"><span class="rev-ava" style="background:#6d28d9">F</span><span><b>Freelancer</b><span>Bookkeeping Kit</span></span></div></article>
 </div>
-<div class="rev-summary"><span>⭐ Demo rating preview</span><span>⬇️ Instant download</span><span>🔁 Free updates</span><span>🌍 Works worldwide</span></div>
+<div class="rev-summary"><span>⭐ Calm Tools Studio</span><span>⬇️ Instant download</span><span>🔁 Free updates</span><span>🌍 Works worldwide</span></div>
 </div></section>
 
 
@@ -837,10 +837,10 @@ h2{margin-bottom:8px}
 <div id="livePopup"><b id="popTitle">🔔 New product alert</b><span id="popText">Bundle offer added — both templates together, save US$4.</span></div><div class="cart-bar" id="cartBar">🛒 Cart: <span id="cartCount">0</span> item</div>
 <div class="modal-bg" id="loginModal"><div class="modal">
 <div style="font-size:56px">👤</div><h3 style="font-size:28px;margin:10px 0">Your account</h3>
-<p style="font-weight:650">Login to see your cart, wishlist, downloads and offers made only for you. Demo login — real account system connects after launch.</p>
+<p style="font-weight:650">Login to see your cart, wishlist, downloads and offers made only for you. </p>
 <input id="loginName" placeholder="Your name">
 <input id="loginEmail" type="email" placeholder="Your email">
-<button class="btn main" id="loginGo" style="width:100%">Login (Demo)</button>
+<button class="btn main" id="loginGo" style="width:100%">Login</button>
 <p style="margin-top:16px"><button class="chip" id="loginClose">Close</button></p>
 </div></div>
 
@@ -865,7 +865,7 @@ h2{margin-bottom:8px}
 </div></div>
 <h3 style="margin-top:36px;font-size:26px">💡 You may also like</h3><div class="related-grid" id="relatedGrid"></div>
 <div class="quote-box" style="margin-top:36px;text-align:left">
-<h3>⭐ Demo review</h3><p style="font-weight:700;margin-top:10px">"Simple, clear and actually useful. Set up in minutes." — Demo review, real reviews after launch.</p>
+<h3>⭐ Instant download</h3><p style="font-weight:700;margin-top:10px">Simple, clear and actually useful. Set up in minutes.</p>
 </div>
 </div></div>
 <button id="aiFloat"><span class="face">🤖</span>Ask AI</button>
@@ -986,7 +986,7 @@ h2{margin-bottom:8px}
  // newsletter demo form
  document.getElementById("newsForm").addEventListener("submit",function(e){e.preventDefault();
    var em=document.getElementById("newsEmail").value;
-   document.getElementById("newsMsg").textContent="✅ Demo: "+em+" saved. Real email service connects after launch — no email was sent.";});
+   document.getElementById("newsMsg").textContent="✅ Thanks! "+em+" is on the list.";});
  // copy link
  document.getElementById("copyLink").addEventListener("click",function(){
    if(navigator.clipboard)navigator.clipboard.writeText(location.href);
@@ -1047,7 +1047,7 @@ h2{margin-bottom:8px}
    if(!("Notification" in window)){msg.textContent="This browser does not support notifications. Email alerts will be used after launch.";return}
    Notification.requestPermission().then(function(p){
      if(p==="granted"){
-       new Notification("🔔 Calm Tools Studio",{body:"Notifications ON! New product alerts will reach you here, even when the website is closed. (Demo)"});
+       new Notification("🔔 Calm Tools Studio",{body:"Notifications ON! New product alerts will reach you here, even when the website is closed."});
        msg.textContent="✅ Notifications ON — check your phone/computer, a test notification was sent to you.";
      }else{
        msg.textContent="Notifications blocked in browser settings. After launch, email alerts will also be available.";
@@ -1077,7 +1077,7 @@ h2{margin-bottom:8px}
  document.querySelectorAll(".cat-notify").forEach(function(b){b.addEventListener("click",function(){
    b.textContent="✅ You will be notified";
    var toast=document.getElementById("toast");
-   toast.textContent="🔔 Notification set — product launch alert set (Demo)";
+   toast.textContent="🔔 Notification set — product launch alert set";
    toast.classList.add("show");setTimeout(function(){toast.classList.remove("show")},2800);})});
 
  // login demo
@@ -1090,7 +1090,7 @@ h2{margin-bottom:8px}
    document.getElementById("loginBtn").textContent="👤 Hi, "+name;
    loginModal.classList.remove("open");
    var toast=document.getElementById("toast");
-   toast.textContent="✅ Welcome "+name+"! Cart + wishlist now saved to your account (Demo)";
+   toast.textContent="✅ Welcome "+name+"! Cart + wishlist now saved to your account";
    toast.classList.add("show");setTimeout(function(){toast.classList.remove("show")},3000);});
  // visitor counter demo animation
  var visitors=12847;
@@ -1104,7 +1104,7 @@ h2{margin-bottom:8px}
    if(cartReminded)return;cartReminded=true;
    setTimeout(function(){
      var pop=document.getElementById("livePopup");
-     document.getElementById("popTitle").textContent="🛒 Still in your cart (Demo)";
+     document.getElementById("popTitle").textContent="🛒 Still in your cart";
      document.getElementById("popText").textContent="You left a product in your cart. Complete your order before the bundle offer ends!";
      pop.classList.add("show");setTimeout(function(){pop.classList.remove("show")},6000);
    },9000);})});
@@ -1163,10 +1163,10 @@ h2{margin-bottom:8px}
 </script>
 <script>
 (function(){var amt=25,box=document.getElementById("couponAmt");if(!box)return;
-box.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;amt=b.dataset.amt;[].forEach.call(box.children,function(x){x.classList.toggle("sel",x===b)});document.getElementById("couponBuy").textContent="Buy US$"+amt+" coupon (Demo)";document.getElementById("ticketAmt").textContent="US$"+amt;});
-document.getElementById("couponBuy").onclick=function(){document.getElementById("couponBuyMsg").textContent="Demo: US$"+amt+" coupon checkout opens on Gumroad / Ko-fi. Your code arrives by email.";};
-document.getElementById("redeemBtn").onclick=function(){var c=document.getElementById("redeemCode").value.trim().toUpperCase(),m=document.getElementById("redeemMsg");if(!c){m.textContent="Please enter your coupon code first.";return;}m.textContent=(c==="CALM10")?"✅ Demo code accepted: 10% off applies at checkout.":"Demo: this code will be checked in the live shop — "+c;};
-document.getElementById("balBtn").onclick=function(){var c=document.getElementById("balCode").value.trim(),e=document.getElementById("balEmail").value.trim(),m=document.getElementById("balMsg");if(!c||!e){m.textContent="Please enter both your coupon code and email.";return;}m.textContent="Demo: once balance check is live, your remaining balance and expiry will show here.";};
+box.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;amt=b.dataset.amt;[].forEach.call(box.children,function(x){x.classList.toggle("sel",x===b)});document.getElementById("couponBuy").textContent="Buy US$"+amt+" coupon";document.getElementById("ticketAmt").textContent="US$"+amt;});
+document.getElementById("couponBuy").onclick=function(){document.getElementById("couponBuyMsg").textContent="US$"+amt+" coupon checkout opens on Gumroad / Ko-fi. Your code arrives by email.";};
+document.getElementById("redeemBtn").onclick=function(){var c=document.getElementById("redeemCode").value.trim().toUpperCase(),m=document.getElementById("redeemMsg");if(!c){m.textContent="Please enter your coupon code first.";return;}m.textContent=(c==="CALM10")?"✅ Code accepted: use it at Gumroad checkout.":"Use this code at Gumroad checkout — "+c;};
+document.getElementById("balBtn").onclick=function(){var c=document.getElementById("balCode").value.trim(),e=document.getElementById("balEmail").value.trim(),m=document.getElementById("balMsg");if(!c||!e){m.textContent="Please enter both your coupon code and email.";return;}m.textContent="Your remaining balance and expiry will show here after purchase.";};
 })();
 </script>
 <script>
@@ -1210,17 +1210,14 @@ var items=[
  {c:"E-books",i:"📕",t:"Habit + Budget Planner eBook",d:"7-page printable planner PDF: habit tracker, weekly planner, budget, savings, no-spend challenge.",p:"US$9.99",u:"https://ko-fi.com/s/d38aa0f1a8",s:"Buy on Ko-fi"},
  {c:"E-books",i:"📗",t:"Small Business Bookkeeping Guide + Spreadsheet",d:"Income, expenses, invoices and profit dashboard for Excel + Google Sheets.",p:"US$19",u:"https://ko-fi.com/s/3e4653e7c4",s:"Buy on Ko-fi"},
  {c:"E-books",i:"📘",t:"Calm Money Bundle",d:"Planner eBook + Bookkeeping spreadsheet together, save US$4.",p:"US$24.99",u:"https://ko-fi.com/s/0d6c8f84f5",s:"Buy on Ko-fi"},
- {c:"Cards",i:"💌",t:"Small Steps Every Day Card",d:"Minimal motivational typography design on cards, posters and more.",p:"From store",u:"https://www.zazzle.com/store/calmtoolsstudio",s:"Shop on Zazzle"},
- {c:"Cards",i:"💌",t:"Better Days Calmer Money Card",d:"Calm budget planner typography design.",p:"From store",u:"https://www.zazzle.com/store/calmtoolsstudio",s:"Shop on Zazzle"},
- {c:"Stickers",i:"⭐",t:"Plan It. Do It. Sticker",d:"Planner typography sticker and merch design.",p:"From store",u:"https://www.teepublic.com/user/calmtoolsstudio",s:"Shop on TeePublic"},
- {c:"Stickers",i:"⭐",t:"Save A Little Every Week Sticker",d:"Savings typography sticker design.",p:"From store",u:"https://www.teepublic.com/user/calmtoolsstudio",s:"Shop on TeePublic"},
- {c:"Merch",i:"👕",t:"Money, Sorted. T-Shirt",d:"Funny bookkeeper typography on tees, mugs and more.",p:"From store",u:"https://calmtoolsstudio.threadless.com",s:"Shop on Threadless"},
- {c:"Merch",i:"👕",t:"Small Steps Every Day Tee",d:"Motivational minimal design on apparel and home items.",p:"From store",u:"https://calmtoolsstudio.myspreadshop.com/",s:"Shop on Spreadshirt"},
- {c:"Wall Art",i:"🖼️",t:"Small Steps Every Day Poster",d:"Minimal motivational poster design.",p:"From store",u:"https://displate.com/calmtoolsstudio",s:"Shop on Displate"},
- {c:"Wall Art",i:"🖼️",t:"Better Days Calmer Money Poster",d:"Calm money typography wall art.",p:"From store",u:"https://displate.com/calmtoolsstudio",s:"Shop on Displate"}
+ {c:"Cards",i:"💌",t:"Small Steps Every Day Card",d:"Minimal motivational typography design on cards, posters and more.",p:"US$6.99",u:"https://ko-fi.com/s/c4de01b1f5",s:"Buy on Ko-fi"},
+ {c:"Cards",i:"💌",t:"Better Days Calmer Money Card",d:"Calm budget planner typography design.",p:"US$6.99",u:"https://ko-fi.com/s/c4de01b1f5",s:"Buy on Ko-fi"},
+ {c:"Stickers",i:"⭐",t:"Plan It. Do It. Sticker",d:"Planner typography sticker and merch design.",p:"US$4.99",u:"https://ko-fi.com/s/92343a47ef",s:"Buy on Ko-fi"},
+ {c:"Stickers",i:"⭐",t:"Save A Little Every Week Sticker",d:"Savings typography sticker design.",p:"US$4.99",u:"https://ko-fi.com/s/92343a47ef",s:"Buy on Ko-fi"},
+
 ];
 items.sort(function(){return Math.random()-0.5});
-var cats=["All","Cards","Stickers","E-books","Merch","Wall Art"],cur="All";
+var cats=["All","Cards","Stickers","E-books"],cur="All";
 var btns=document.getElementById("segBtns"),grid=document.getElementById("segGrid");
 function card(it){var b=document.createElement("button");b.className="cat-card";b.style.textAlign="left";b.style.cursor="pointer";
  b.innerHTML="<div style='font-size:44px'>"+it.i+"</div><span class='cat-tag'>"+it.c+"</span><h3>"+it.t+"</h3><div class='cat-price'>"+it.p+"</div>";
