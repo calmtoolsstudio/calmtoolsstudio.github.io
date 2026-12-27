@@ -1142,7 +1142,14 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
   if(t.indexOf("bundle")>-1||t.indexOf("both")>-1)a="Best value: the <b>Bundle</b> US$24.99. <a href='https://ko-fi.com/s/0d6c8f84f5' target='_blank'><b>Get the bundle</b></a>";
   else if(t.indexOf("habit")>-1||t.indexOf("budget")>-1||t.indexOf("save")>-1)a="Take the <b>Habit + Budget Planner</b> US$9.99. <a href='https://ko-fi.com/s/d38aa0f1a8' target='_blank'><b>Get it here</b></a>";
   else if(t.indexOf("business")>-1||t.indexOf("invoice")>-1||t.indexOf("money")>-1||t.indexOf("profit")>-1)a="Take the <b>Small Business Bookkeeping Kit</b> US$19. <a href='https://ko-fi.com/s/3e4653e7c4' target='_blank'><b>Get it here</b></a>";
-  else a="Tell me: <b>business money</b>, <b>habits</b> or <b>budget</b>?";
+  else if(t.indexOf("coupon")>-1||t.indexOf("discount")>-1||t.indexOf("offer")>-1||t.indexOf("code")>-1)a="Use code <b>WELCOME20</b> at Gumroad checkout for <b>20% off</b> until 6 January 2027.";
+  else if(t.indexOf("price")>-1||t.indexOf("cost")>-1||t.indexOf("much")>-1)a="Planner <b>US$9.99</b>, Bookkeeping Kit <b>US$19</b>, both together in the Bundle <b>US$24.99</b>. Code WELCOME20 gives 20% off on Gumroad.";
+  else if(t.indexOf("download")>-1||t.indexOf("deliver")>-1||t.indexOf("receive")>-1||t.indexOf("get my")>-1)a="After checkout you get an <b>instant download</b> link on screen and by email. Nothing ships physically.";
+  else if(t.indexOf("excel")>-1||t.indexOf("sheet")>-1||t.indexOf("google")>-1)a="The Bookkeeping Kit works in <b>Excel and Google Sheets</b>. Yellow cells are yours to fill, blue cells calculate automatically.";
+  else if(t.indexOf("print")>-1||t.indexOf("tablet")>-1||t.indexOf("pdf")>-1)a="The planner is a <b>7-page PDF</b>. Print at home on A4/Letter or write on a tablet.";
+  else if(t.indexOf("pay")>-1||t.indexOf("paypal")>-1||t.indexOf("card")>-1)a="Payment is safe on <b>Gumroad or Ko-fi checkout</b>. Tap a Buy button and pay there; this site never takes your card.";
+  else if(t.indexOf("hi")===0||t.indexOf("hello")>-1||t.indexOf("hey")>-1)a="Hi! Ask me about <b>business money</b>, <b>habits</b>, <b>budget</b>, prices or the discount code.";
+  else a="I can help with <b>business money</b>, <b>habits</b>, <b>budget</b>, prices, download and discount code. Tell me a little more.";
   var me=document.createElement("div");me.className="ai-msg me";me.textContent=q;chat.appendChild(me);
   var w=document.createElement("div");w.className="ai-msg";w.innerHTML=a;chat.appendChild(w);w.scrollIntoView({behavior:"smooth",block:"nearest"});}
  var send=fresh("aiSend"),txt=document.getElementById("aiText");
