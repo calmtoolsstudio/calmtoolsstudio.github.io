@@ -1230,25 +1230,25 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
 <script>
 (function(){
 var items=[
- {c:"E-books",i:"📕",t:"Habit + Budget Planner eBook",d:"7-page printable planner PDF: habit tracker, weekly planner, budget, savings, no-spend challenge.",p:"US$9.99",u:"https://ko-fi.com/s/d38aa0f1a8",s:"Buy on Ko-fi"},
- {c:"E-books",i:"📗",t:"Small Business Bookkeeping Guide + Spreadsheet",d:"Income, expenses, invoices and profit dashboard for Excel + Google Sheets.",p:"US$19",u:"https://ko-fi.com/s/3e4653e7c4",s:"Buy on Ko-fi"},
- {c:"E-books",i:"📘",t:"Calm Money Bundle",d:"Planner eBook + Bookkeeping spreadsheet together, save US$4.",p:"US$24.99",u:"https://ko-fi.com/s/0d6c8f84f5",s:"Buy on Ko-fi"},
- {c:"Cards",i:"💌",t:"Small Steps Every Day Card",d:"Minimal motivational typography design on cards, posters and more.",p:"US$6.99",u:"https://ko-fi.com/s/c4de01b1f5",s:"Buy on Ko-fi"},
- {c:"Cards",i:"💌",t:"Better Days Calmer Money Card",d:"Calm budget planner typography design.",p:"US$6.99",u:"https://ko-fi.com/s/c4de01b1f5",s:"Buy on Ko-fi"},
- {c:"Stickers",i:"⭐",t:"Plan It. Do It. Sticker",d:"Planner typography sticker and merch design.",p:"US$4.99",u:"https://ko-fi.com/s/92343a47ef",s:"Buy on Ko-fi"},
- {c:"Stickers",i:"⭐",t:"Save A Little Every Week Sticker",d:"Savings typography sticker design.",p:"US$4.99",u:"https://ko-fi.com/s/92343a47ef",s:"Buy on Ko-fi"},
+ {c:"E-books",i:"📕",img:"img/design3.jpg",t:"Habit + Budget Planner eBook",d:"7-page printable planner PDF: habit tracker, weekly planner, budget, savings, no-spend challenge.",p:"US$9.99",u:"https://ko-fi.com/s/d38aa0f1a8",s:"Buy on Ko-fi"},
+ {c:"E-books",i:"📗",img:"img/design2.jpg",t:"Small Business Bookkeeping Guide + Spreadsheet",d:"Income, expenses, invoices and profit dashboard for Excel + Google Sheets.",p:"US$19",u:"https://ko-fi.com/s/3e4653e7c4",s:"Buy on Ko-fi"},
+ {c:"E-books",i:"📘",img:"img/design1.jpg",t:"Calm Money Bundle",d:"Planner eBook + Bookkeeping spreadsheet together, save US$4.",p:"US$24.99",u:"https://ko-fi.com/s/0d6c8f84f5",s:"Buy on Ko-fi"},
+ {c:"Cards",i:"💌",img:"img/design1.jpg",t:"Small Steps Every Day Card",d:"Minimal motivational typography design on cards, posters and more.",p:"US$6.99",u:"https://ko-fi.com/s/c4de01b1f5",s:"Buy on Ko-fi"},
+ {c:"Cards",i:"💌",img:"img/design3.jpg",t:"Better Days Calmer Money Card",d:"Calm budget planner typography design.",p:"US$6.99",u:"https://ko-fi.com/s/c4de01b1f5",s:"Buy on Ko-fi"},
+ {c:"Stickers",i:"⭐",img:"img/design4.jpg",t:"Plan It. Do It. Sticker",d:"Planner typography sticker and merch design.",p:"US$4.99",u:"https://ko-fi.com/s/92343a47ef",s:"Buy on Ko-fi"},
+ {c:"Stickers",i:"⭐",img:"img/design5.jpg",t:"Save A Little Every Week Sticker",d:"Savings typography sticker design.",p:"US$4.99",u:"https://ko-fi.com/s/92343a47ef",s:"Buy on Ko-fi"},
 
 ];
 items.sort(function(){return Math.random()-0.5});
 var cats=["All","Cards","Stickers","E-books"],cur="All";
 var btns=document.getElementById("segBtns"),grid=document.getElementById("segGrid");
 function card(it){var b=document.createElement("button");b.className="cat-card";b.style.textAlign="left";b.style.cursor="pointer";
- b.innerHTML="<div style='font-size:44px'>"+it.i+"</div><span class='cat-tag'>"+it.c+"</span><h3>"+it.t+"</h3><div class='cat-price'>"+it.p+"</div>";
+ b.innerHTML="<img src='"+it.img+"' alt='"+it.t+"' style='width:100%;border-radius:14px;display:block;margin-bottom:10px'><span class='cat-tag'>"+it.c+"</span><h3>"+it.t+"</h3><div class='cat-price'>"+it.p+"</div>";
  b.addEventListener("click",function(){openSeg(it)});return b}
 function render(){grid.innerHTML="";items.filter(function(x){return cur==="All"||x.c===cur}).forEach(function(x){grid.appendChild(card(x))});
  btns.innerHTML="";cats.forEach(function(c){var b=document.createElement("button");b.className="chip"+(c===cur?" active":"");b.textContent=c;
   b.addEventListener("click",function(){cur=c;render()});btns.appendChild(b)})}
-function openSeg(it){document.getElementById("segArt").textContent=it.i;
+function openSeg(it){document.getElementById("segArt").innerHTML="<img src=\""+it.img+"\" alt=\""+it.t+"\" style=\"max-width:420px;width:100%;border-radius:18px\">";
  document.getElementById("segTitle").textContent=it.t;document.getElementById("segDesc").textContent=it.d;
  document.getElementById("segPrice").textContent=it.p;
  document.getElementById("segBuy").innerHTML="<a class='btn main' target='_blank' rel='noopener' href='"+it.u+"'>"+it.s+"</a>";
