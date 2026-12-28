@@ -655,14 +655,14 @@ var now=new Date(),year=now.getFullYear();
 var btns=document.getElementById("monthBtns");
 function render(m){
  [].forEach.call(btns.children,function(b,i){b.className="mbtn"+(i===m?" on":"")});
- var box=document.getElementById("calBox");box.style.background=themes[m][1];
+ var box=document.getElementById("calBox");box.style.background=themes[m][1];box.style.boxShadow='0 24px 60px rgba(0,0,0,.28)';box.style.border='1px solid rgba(255,255,255,.35)';
  var first=new Date(year,m,1).getDay(),days=new Date(year,m+1,0).getDate(),notes=[];
  var name=new Date(year,m,1).toLocaleString(undefined,{month:"long"});
- var html="<h3 style='margin:0 0 4px;font-size:26px'>"+themes[m][0]+" — "+name+" "+year+"</h3><p style='margin:0 0 14px;opacity:.92'>Special festival days shine in pink ✨</p><div style='display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center'>";
+ var html="<div style='display:flex;justify-content:space-between;align-items:center;gap:12px'><div><div style='font-size:13px;letter-spacing:3px;opacity:.85'>"+themes[m][0].toUpperCase()+"</div><h3 style='margin:2px 0 4px;font-size:38px;line-height:1'>"+name+" <span style='opacity:.75;font-size:24px'>"+year+"</span></h3><p style='margin:0;opacity:.92'>Special festival days shine in pink ✨</p></div><div class='today' style='font-size:64px'>"+themes[m][0].split(" ")[0]+"</div></div><div style='background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:14px;margin-top:16px;display:grid;grid-template-columns:repeat(7,1fr);gap:7px;text-align:center'>";
  ["Su","Mo","Tu","We","Th","Fr","Sa"].forEach(function(d){html+="<b>"+d+"</b>"});
  for(var i=0;i<first;i++)html+="<span></span>";
  for(var d=1;d<=days;d++){var today=m===now.getMonth()&&d===now.getDate();var sp=special[m+"-"+d];if(sp)notes.push(d+" — "+sp);
-  html+="<span class='"+(today?"today":"")+"' title='"+(sp||"")+"' style='padding:9px 0;border-radius:10px;"+(today?"background:#f5c044;color:#17202b;font-weight:900":sp?"background:#ff4d8d;color:#fff;font-weight:900;box-shadow:0 0 14px rgba(255,77,141,.8)":"background:rgba(255,255,255,.14)")+"'>"+d+(sp?" ✨":"")+"</span>"}
+  html+="<span class='"+(today?"today":"")+"' title='"+(sp||"")+"' style='padding:11px 0;border-radius:12px;font-size:16px;"+(today?"background:#f5c044;color:#17202b;font-weight:900":sp?"background:#ff4d8d;color:#fff;font-weight:900;box-shadow:0 0 14px rgba(255,77,141,.8)":"background:rgba(255,255,255,.14)")+"'>"+d+(sp?" ✨":"")+"</span>"}
  html+="</div>"+(notes.length?"<p style='margin:14px 0 0;font-weight:700'>✨ Special this month: "+notes.join(" · ")+"</p>":"<p style='margin:14px 0 0'>A calm month — one small step every day.</p>");
  box.innerHTML=html;
 }
