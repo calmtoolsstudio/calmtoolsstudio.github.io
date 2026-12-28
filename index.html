@@ -834,7 +834,7 @@ document.getElementById('giftBuy').href=p.value;}
 <div class="ai-box" style="margin-top:40px">
 <div class="ai-head"><span class="ai-ava">🤖</span><div><h3>Calm AI Helper</h3><p style="color:#d8e2ec;font-size:14px"><span class="live-dot"></span>Online · answers instantly</p></div></div>
 <div class="ai-body">
-<div id="aiChat"><div class="ai-msg">Hi! 👋 I help you pick the right template. What do you want to organise — <b>business money</b>, <b>habits</b>, or <b>budget</b>?</div></div>
+<div id="aiChat"><div class="ai-msg">Hi! 👋 Which language would you like to chat in? <b>English</b>, <b>Español</b>, <b>Français</b>, <b>Deutsch</b>, <b>Português</b> or <b>Hindi</b>? Type your language, then ask me anything.</div></div>
 <div class="ai-chips">
 <button class="chip ai-chip" data-q="business money">💼 Business money</button>
 <button class="chip ai-chip" data-q="habits">🌱 Build habits</button>
@@ -1263,7 +1263,13 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
  function fresh(id){var el=document.getElementById(id);if(!el)return null;var c=el.cloneNode(true);el.parentNode.replaceChild(c,el);return c}
  var chat=document.getElementById("aiChat");
  function reply(q){var t=q.toLowerCase(),a;
-  if(t.indexOf("stuck")>-1||t.indexOf("pending")>-1||t.indexOf("failed")>-1||t.indexOf("charged")>-1||t.indexOf("deduct")>-1||t.indexOf("double")>-1)a="Sorry about that. If payment is <b>stuck or pending</b>: 1) Do not pay again yet. 2) Check your email and bank/PayPal — pending payments usually clear or auto-refund in a few days. 3) If money was taken but no download arrived, send us your <b>order email, store name, amount and date</b>. We will verify it properly, and if your payment is confirmed we will make a <b>one-time coupon for the same amount, valid for 1–2 days</b>, so you can get your product without paying again.";
+  if(t==="english"||t.indexOf("in english")>-1)a="Great, we will chat in <b>English</b>. Ask me about products, prices, payment, download, gift or stores.";
+  else if(t.indexOf("español")>-1||t.indexOf("espanol")>-1||t.indexOf("spanish")>-1)a="Perfecto, hablamos en <b>español</b>. Pregúntame por productos, precios, pago, descarga, regalos o tiendas.";
+  else if(t.indexOf("français")>-1||t.indexOf("francais")>-1||t.indexOf("french")>-1)a="Parfait, nous parlons en <b>français</b>. Posez-moi vos questions sur les produits, prix, paiement, téléchargement, cadeaux ou boutiques.";
+  else if(t.indexOf("deutsch")>-1||t.indexOf("german")>-1)a="Gerne, wir sprechen <b>Deutsch</b>. Fragen Sie mich zu Produkten, Preisen, Zahlung, Download, Geschenken oder Shops.";
+  else if(t.indexOf("português")>-1||t.indexOf("portugues")>-1||t.indexOf("portuguese")>-1)a="Ótimo, vamos conversar em <b>português</b>. Pergunte sobre produtos, preços, pagamento, download, presentes ou lojas.";
+  else if(t.indexOf("hindi")>-1||t.indexOf("hinglish")>-1)a="Theek hai, hum <b>Hinglish</b> me baat karenge. Product, price, payment, download, gift ya store — kuch bhi pucho.";
+  else if(t.indexOf("stuck")>-1||t.indexOf("pending")>-1||t.indexOf("failed")>-1||t.indexOf("charged")>-1||t.indexOf("deduct")>-1||t.indexOf("double")>-1)a="Sorry about that. If payment is <b>stuck or pending</b>: 1) Do not pay again yet. 2) Check your email and bank/PayPal — pending payments usually clear or auto-refund in a few days. 3) If money was taken but no download arrived, send us your <b>order email, store name, amount and date</b>. We will verify it properly, and if your payment is confirmed we will make a <b>one-time coupon for the same amount, valid for 1–2 days</b>, so you can get your product without paying again.";
   else if(t.indexOf("refund")>-1||t.indexOf("return")>-1||t.indexOf("cancel")>-1)a="For a <b>refund or cancellation</b>, contact the store where you paid (Gumroad/Ko-fi/Payhip) with your order email. If the file is wrong or broken, message us first — we will fix or replace it.";
   else if(t.indexOf("gift")>-1)a="Yes! Use the <b>Gift section</b> on this page: write their name and your message, preview the card, then buy. Add the same note at checkout so we include it.";
   else if(t.indexOf("card")>-1||t.indexOf("sticker")>-1||t.indexOf("birthday")>-1||t.indexOf("new year")>-1)a="We have <b>Calm Cards US$6.99</b>, <b>Stickers US$4.99</b> and <b>Premium Birthday + New Year Cards US$9.99</b> — see Shop by category above.";
