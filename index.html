@@ -807,7 +807,7 @@ function render(m){
  ["SUN","MON","TUE","WED","THU","FRI","SAT"].forEach(function(d,i){html+="<b style='letter-spacing:1px;font-size:13px;color:"+(i===0?"#d81b60":"#5a6b7a")+"'>"+d+"</b>"});
  for(var i=0;i<first;i++)html+="<span></span>";
  for(var d=1;d<=days;d++){var today=m===now.getMonth()&&d===now.getDate();var sp=special[m+"-"+d];if(sp)notes.push(d+" — "+sp);
-  html+="<span onclick=\"location.hash='gift'\" class='"+(today?"today":"")+"' title='Make a card for this day' style='cursor:pointer;padding:14px 0;border-radius:12px;font-size:18px;color:#17202b;"+(today?"background:#f5c044;color:#17202b;font-weight:900":sp?"background:#ff4d8d;color:#fff;font-weight:900;box-shadow:0 0 14px rgba(255,77,141,.8)":"background:#f3f6f9")+"'>"+d+(sp?" "+sp.split(" ")[0]:"")+"</span>"}
+  html+="<span onclick=\"location.hash='gift'\" class='"+(today?"today":"")+"' title='Make a card for this day' style='cursor:pointer;padding:14px 0;border-radius:12px;font-size:18px;color:#17202b;"+(today?"background:#f5c044;color:#17202b;font-weight:900":sp?"background:#ff4d8d;color:#fff;font-weight:900;box-shadow:0 0 14px rgba(255,77,141,.8)":"background:linear-gradient(120deg,#f3f6f9,#ffeef6,#eaf6ff,#f3f6f9);background-size:300% 300%;animation:calGlow 10s ease infinite")+"'>"+d+(sp?" "+sp.split(" ")[0]:"")+"</span>"}
  html+="</div>"+(notes.length?"<p style='margin:14px 0 0;font-weight:700'>✨ Special this month: "+notes.join(" · ")+"</p>":"<p style='margin:14px 0 0'>A calm month — one small step every day.</p>");
  box.innerHTML=html;
 }
