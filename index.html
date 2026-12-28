@@ -646,7 +646,7 @@ html{scroll-padding-top:110px}section{scroll-margin-top:110px}
 <a class="btn main" href="https://calmtoolsstudio.gumroad.com/l/small-business-bookkeeping" target="_blank" rel="noopener">Buy featured kit</a></div>
 </div></div></section>
 <section id="calendar" style="padding:26px 0"><div class="wrap"><h2>📅 Your year, calmly planned</h2><p>Tap a month — it opens with its own season theme and special festival days.</p><div id="monthBtns" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"></div><div id="calBox" style="color:#fff;border-radius:20px;padding:20px;overflow:hidden;position:relative;transition:background .6s"></div></div></section>
-<style>@keyframes calFloat{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}#calBox .today{animation:calFloat 2.4s ease-in-out infinite}.mbtn{border:0;border-radius:999px;padding:9px 15px;font-weight:800;cursor:pointer;background:#e8eef4;color:#17202b}.mbtn.on{background:#17202b;color:#f5c044}</style>
+<style>@keyframes calFloat{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}#calBox .today{animation:calFloat 2.4s ease-in-out infinite}.mbtn{border:0;border-radius:999px;padding:9px 15px;font-weight:800;cursor:pointer;background:#e8eef4;color:#17202b}.mbtn.on{background:#17202b;color:#f5c044}#calBox,#calBox p,#calBox h3,#calBox span{color:#fff}</style>
 <script>(function(){
 var themes=[
 ["❄️ Winter","linear-gradient(135deg,#17202b,#33526b)"],["💝 Love Month","linear-gradient(135deg,#4a1230,#c2185b)"],["🌸 Spring","linear-gradient(135deg,#1d4a2a,#43a047)"],["🌷 Bloom","linear-gradient(135deg,#4a2a5a,#8e5bb5)"],["☀️ Early Summer","linear-gradient(135deg,#7a4a00,#e69c00)"],["🌞 Summer","linear-gradient(135deg,#8a3b00,#f07b1d)"],["🏖️ High Summer","linear-gradient(135deg,#00566b,#00a3b8)"],["🌻 Late Summer","linear-gradient(135deg,#6b5a00,#c9a227)"],["🍂 Autumn","linear-gradient(135deg,#5a2d00,#b45f06)"],["🎃 Halloween Month","linear-gradient(135deg,#241033,#6a1b9a)"],["🍁 Late Autumn","linear-gradient(135deg,#4a2400,#8d5a13)"],["🎄 Festive","linear-gradient(135deg,#0d3b2e,#b71c1c)"]];
@@ -853,9 +853,8 @@ document.getElementById('giftBuy').href=p.value;}
 
 
 
-<section id="ai" style="padding-top:10px"><div class="wrap">
-<h2>🤖 Ask our AI helper</h2><p class="sub">Tell it what you need — it recommends the right template. Works right here, answers instantly.</p>
-<div class="ai-box" style="margin-top:40px">
+<section id="ai" style="display:none;position:fixed;right:16px;bottom:86px;width:min(380px,92vw);max-height:78vh;overflow:auto;z-index:9999"><div>
+<div class="ai-box" style="margin:0;box-shadow:0 24px 60px rgba(0,0,0,.35)">
 <div class="ai-head"><span class="ai-ava">🤖</span><div><h3>Calm AI Helper</h3><p style="color:#d8e2ec;font-size:14px"><span class="live-dot"></span>Online · answers instantly</p></div></div>
 <div class="ai-body">
 <div id="aiChat"><div class="ai-msg">Hi! 👋 Which language would you like to chat in? <b>English</b>, <b>Español</b>, <b>Français</b>, <b>Deutsch</b>, <b>Português</b>, <b>日本語 (Japanese)</b> or <b>Hindi</b>? Type your language, then ask me anything.</div></div>
@@ -1318,7 +1317,7 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
  if(txt)txt.addEventListener("keydown",function(e){if(e.key==="Enter"&&send)send.click()});
  document.querySelectorAll(".ai-chip").forEach(function(b){var c=b.cloneNode(true);b.parentNode.replaceChild(c,b);c.addEventListener("click",function(){reply(c.dataset.q)})});
  var fl=fresh("aiFloat");
- if(fl)fl.addEventListener("click",function(){document.getElementById("ai").scrollIntoView({behavior:"smooth"});setTimeout(function(){txt.focus()},600)});
+ if(fl)fl.addEventListener("click",function(){var sec=document.getElementById("ai");sec.style.display=sec.style.display==="none"?"block":"none";if(sec.style.display==="block")setTimeout(function(){txt.focus()},100)});
  var modal=document.getElementById("loginModal"),lb=fresh("loginBtn"),lc=fresh("loginClose"),lg=fresh("loginGo");
  if(lb)lb.addEventListener("click",function(){modal.classList.add("open")});
  if(lc)lc.addEventListener("click",function(){modal.classList.remove("open")});
