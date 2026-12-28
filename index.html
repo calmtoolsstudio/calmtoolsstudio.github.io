@@ -805,6 +805,7 @@ document.getElementById('giftBuy').href=p.value;}
 <div class="ai-head"><span class="ai-ava">🤖</span><div><h3>Calm AI Helper</h3><p style="color:#d8e2ec;font-size:14px"><span class="live-dot"></span>Online · answers instantly</p></div></div>
 <div class="ai-body">
 <div id="aiChat"><div class="ai-msg">Hi! 👋 Which language would you like to chat in? <b>English</b>, <b>Español</b>, <b>Français</b>, <b>Deutsch</b>, <b>Português</b>, <b>日本語 (Japanese)</b> or <b>Hindi</b>? Type your language, then ask me anything.</div></div>
+<div id="langBtns" style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0"><button class="chip lang-btn" data-q="English">English</button><button class="chip lang-btn" data-q="Español">Español</button><button class="chip lang-btn" data-q="Français">Français</button><button class="chip lang-btn" data-q="Deutsch">Deutsch</button><button class="chip lang-btn" data-q="Português">Português</button><button class="chip lang-btn" data-q="日本語">日本語</button><button class="chip lang-btn" data-q="Hindi">Hindi</button></div>
 <div class="ai-chips" id="aiChips" style="display:none">
 <button class="chip ai-chip" data-q="business money">💼 Business money</button>
 <button class="chip ai-chip" data-q="habits">🌱 Build habits</button>
@@ -1061,12 +1062,12 @@ document.getElementById('giftBuy').href=p.value;}
    else if(s.indexOf("budget")>-1||s.indexOf("save")>-1||s.indexOf("saving")>-1)ans="💰 For budgeting, the <b>Habit + Budget Planner</b> (US$9.99) has a monthly budget + savings tracker. Running a business too? The bundle saves you US$4.";
    else if(s.indexOf("business")>-1||s.indexOf("shop")>-1||s.indexOf("invoice")>-1||s.indexOf("money")>-1||s.indexOf("profit")>-1)ans="💼 For business money, take the <b>Small Business Bookkeeping Kit</b> (US$19) — income, expenses, invoices and profit dashboard in Excel + Google Sheets. <a href='https://ko-fi.com/s/3e4653e7c4' target='_blank' rel='noopener'><b>Get it here</b></a>";
    else ans="I can help with <b>business money</b>, <b>habits</b> or <b>budget</b>. Tap a button above, or tell me a little more 🙂";
-   if(["english","español","espanol","spanish","français","francais","french","deutsch","german","português","portugues","portuguese","japanese","日本語","japan","hindi","hinglish"].some(function(w){return t.indexOf(w)>-1})){var ch=document.getElementById("aiChips");if(ch)ch.style.display="flex"}
+   if(["english","español","espanol","spanish","français","francais","french","deutsch","german","português","portugues","portuguese","japanese","日本語","japan","hindi","hinglish"].some(function(w){return t.indexOf(w)>-1})){var ch=document.getElementById("aiChips");if(ch)ch.style.display="flex";var lb=document.getElementById("langBtns");if(lb)lb.style.display="none"}
   var me=document.createElement("div");me.className="ai-msg me";me.textContent=q;aiChat.appendChild(me);
    var wait=document.createElement("div");wait.className="ai-msg";wait.innerHTML='<span class="typing">🤖 thinking…</span>';aiChat.appendChild(wait);
    setTimeout(function(){wait.innerHTML=ans;wait.scrollIntoView({behavior:"smooth",block:"nearest"})},750);
  }
- document.querySelectorAll(".ai-chip").forEach(function(b){b.addEventListener("click",function(){aiReply(b.dataset.q)})});
+ document.querySelectorAll(".ai-chip,.lang-btn").forEach(function(b){b.addEventListener("click",function(){aiReply(b.dataset.q)})});
  document.getElementById("aiSend").addEventListener("click",function(){
    var v=document.getElementById("aiText").value.trim();if(v){aiReply(v);document.getElementById("aiText").value=""}});
  document.getElementById("aiText").addEventListener("keydown",function(e){if(e.key==="Enter")document.getElementById("aiSend").click()});
@@ -1258,13 +1259,13 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
   else if(t.indexOf("pay")>-1||t.indexOf("paypal")>-1||t.indexOf("card")>-1)a="Payment is safe on <b>Gumroad or Ko-fi checkout</b>. Tap a Buy button and pay there; this site never takes your card.";
   else if(t.indexOf("hi")===0||t.indexOf("hello")>-1||t.indexOf("hey")>-1)a="Hi! Ask me about <b>business money</b>, <b>habits</b>, <b>budget</b>, prices or the discount code.";
   else a="I can help with <b>products, prices, payment problems, refunds, downloads, gifts, coupons and our stores</b>. Tell me a little more and I will guide you.";
-  if(["english","español","espanol","spanish","français","francais","french","deutsch","german","português","portugues","portuguese","japanese","日本語","japan","hindi","hinglish"].some(function(w){return t.indexOf(w)>-1})){var ch=document.getElementById("aiChips");if(ch)ch.style.display="flex"}
+  if(["english","español","espanol","spanish","français","francais","french","deutsch","german","português","portugues","portuguese","japanese","日本語","japan","hindi","hinglish"].some(function(w){return t.indexOf(w)>-1})){var ch=document.getElementById("aiChips");if(ch)ch.style.display="flex";var lb=document.getElementById("langBtns");if(lb)lb.style.display="none"}
   var me=document.createElement("div");me.className="ai-msg me";me.textContent=q;chat.appendChild(me);
   var w=document.createElement("div");w.className="ai-msg";w.innerHTML=a;chat.appendChild(w);w.scrollIntoView({behavior:"smooth",block:"nearest"});}
  var send=fresh("aiSend"),txt=document.getElementById("aiText");
  if(send)send.addEventListener("click",function(){var v=txt.value.trim();if(v){reply(v);txt.value=""}});
  if(txt)txt.addEventListener("keydown",function(e){if(e.key==="Enter"&&send)send.click()});
- document.querySelectorAll(".ai-chip").forEach(function(b){var c=b.cloneNode(true);b.parentNode.replaceChild(c,b);c.addEventListener("click",function(){reply(c.dataset.q)})});
+ document.querySelectorAll(".ai-chip,.lang-btn").forEach(function(b){var c=b.cloneNode(true);b.parentNode.replaceChild(c,b);c.addEventListener("click",function(){reply(c.dataset.q)})});
  var fl=fresh("aiFloat");
  if(fl)fl.addEventListener("click",function(){var sec=document.getElementById("ai");sec.style.display=sec.style.display==="none"?"block":"none";if(sec.style.display==="block")setTimeout(function(){txt.focus()},100)});
  var modal=document.getElementById("loginModal"),lb=fresh("loginBtn"),lc=fresh("loginClose"),lg=fresh("loginGo");
