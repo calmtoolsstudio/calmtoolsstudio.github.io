@@ -673,7 +673,7 @@ render(now.getMonth());
 <div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_dashboard.png" alt="Bookkeeping dashboard demo" style="width:100%;border-radius:12px"><b>Bookkeeping Dashboard</b><p>Income, profit and invoices at a glance.</p></div>
 <div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_habit.png" alt="Habit tracker demo" style="width:100%;border-radius:12px"><b>Monthly Habit Tracker</b><p>Tick your habits, watch the month fill up.</p></div>
 <div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_budget.png" alt="Budget planner demo" style="width:100%;border-radius:12px"><b>Monthly Budget</b><p>Plan spending, savings and debt calmly.</p></div>
-<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/newyear_premium.jpg" alt="Premium New Year 2027 card demo" style="width:100%;border-radius:12px"><b>Premium New Year 2027 Card</b><p>Gold on navy — ready to gift.</p></div>
+<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/newyear_premium.jpg" alt="Premium New Year 2027 card demo" style="width:100%;border-radius:12px"><b>Premium New Year 2027 Card</b><p>“Better days, calmer money — may your year shine as bright as you make others feel.”</p></div>
 </div></div></section>
 <section id="guides" style="padding:26px 0"><div class="wrap"><h2>📚 Free guides</h2><p>Helpful, simple guides — read free, use the tools when you are ready.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
 <a href="/guides/habit-tracker-printable.html" style="background:#fff;border:3px solid #141414;border-radius:18px;padding:20px;font-weight:900">Habit Tracker Printable Guide →</a>
@@ -698,14 +698,14 @@ render(now.getMonth());
 <div id="giftPreview" style="background:linear-gradient(135deg,#101b33,#1d2f52);border:2px solid #d4af37;border-radius:20px;padding:28px;text-align:center;min-height:300px;display:flex;flex-direction:column;justify-content:center">
 <div style="color:#d4af37;letter-spacing:.2em;font-weight:900">A GIFT FOR YOU</div>
 <div id="giftPrevName" style="font-size:38px;font-weight:950;color:#fff;margin:14px 0">For Someone Special</div>
-<div id="giftPrevMsg" style="color:#f5e6b8;font-size:18px">Your message will appear here.</div>
+<div id="giftPrevMsg" style="color:#f5e6b8;font-size:18px">May your days be calm, your heart full, and your dreams closer than ever.</div>
 <div id="giftPrevFrom" style="color:#fff;margin-top:18px">— With love</div>
 <div style="color:#d4af37;margin-top:22px;font-weight:800">Calm Tools Studio</div>
 </div></div></div></div></section>
 <script>
 (function(){function u(){var n=document.getElementById('giftName'),m=document.getElementById('giftMsg'),f=document.getElementById('giftFrom'),p=document.getElementById('giftProduct');
 document.getElementById('giftPrevName').textContent=n.value?('For '+n.value):'For Someone Special';
-document.getElementById('giftPrevMsg').textContent=m.value||'Your message will appear here.';
+document.getElementById('giftPrevMsg').textContent=m.value||'May your days be calm, your heart full, and your dreams closer than ever.';
 document.getElementById('giftPrevFrom').textContent=f.value?('— '+f.value):'— With love';
 document.getElementById('giftBuy').href=p.value;}
 ['giftName','giftMsg','giftFrom','giftProduct'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('input',u);e.addEventListener('change',u)});u();})();
@@ -1244,6 +1244,7 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
   else if(t.indexOf("hindi")>-1||t.indexOf("hinglish")>-1)a="Theek hai, hum <b>Hinglish</b> me baat karenge. Product, price, payment, download, gift ya store — kuch bhi pucho.";
   else if(t.indexOf("stuck")>-1||t.indexOf("pending")>-1||t.indexOf("failed")>-1||t.indexOf("charged")>-1||t.indexOf("deduct")>-1||t.indexOf("double")>-1)a="Sorry about that. If payment is <b>stuck or pending</b>: 1) Do not pay again yet. 2) Check your email and bank/PayPal — pending payments usually clear or auto-refund in a few days. 3) If money was taken but no download arrived, send us your <b>order email, store name, amount and date</b>. We will verify it properly, and if your payment is confirmed we will make a <b>one-time coupon for the same amount, valid for 1–2 days</b>, so you can get your product without paying again.";
   else if(t.indexOf("refund")>-1||t.indexOf("return")>-1||t.indexOf("cancel")>-1)a="For a <b>refund or cancellation</b>, contact the store where you paid (Gumroad/Ko-fi/Payhip) with your order email. If the file is wrong or broken, message us first — we will fix or replace it.";
+  else if(t.indexOf("quote")>-1||t.indexOf("romantic")>-1||t.indexOf("motivational")>-1)a="Here are original lines you can use — <b>Romantic:</b> 'With you, every ordinary day feels like a celebration.' <b>Motivational:</b> 'Small steps every day beat big dreams once a year.' <b>Birthday:</b> 'May your year be as kind and bright as you are.' <b>New Year:</b> 'Better days, calmer money, and a heart full of hope.'";
   else if(t.indexOf("gift")>-1)a="Yes! Use the <b>Gift section</b> on this page: write their name and your message, preview the card, then buy. Add the same note at checkout so we include it.";
   else if(t.indexOf("card")>-1||t.indexOf("sticker")>-1||t.indexOf("birthday")>-1||t.indexOf("new year")>-1)a="We have <b>Calm Cards US$6.99</b>, <b>Stickers US$4.99</b> and <b>Premium Birthday + New Year Cards US$9.99</b> — see Shop by category above.";
   else if(t.indexOf("store")>-1||t.indexOf("shop")>-1||t.indexOf("where")>-1||t.indexOf("buy")>-1)a="You can buy safely on <b>Ko-fi, Gumroad or Payhip</b> — tap any Buy button. Designs are also on TeePublic, Threadless, Zazzle and Spreadshirt.";
