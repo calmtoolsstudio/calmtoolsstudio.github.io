@@ -1258,7 +1258,13 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
  function fresh(id){var el=document.getElementById(id);if(!el)return null;var c=el.cloneNode(true);el.parentNode.replaceChild(c,el);return c}
  var chat=document.getElementById("aiChat");
  function reply(q){var t=q.toLowerCase(),a;
-  if(t.indexOf("bundle")>-1||t.indexOf("both")>-1)a="Best value: the <b>Bundle</b> US$24.99. <a href='https://ko-fi.com/s/0d6c8f84f5' target='_blank'><b>Get the bundle</b></a>";
+  if(t.indexOf("stuck")>-1||t.indexOf("pending")>-1||t.indexOf("failed")>-1||t.indexOf("charged")>-1||t.indexOf("deduct")>-1||t.indexOf("double")>-1)a="Sorry about that. If payment is <b>stuck or pending</b>: 1) Do not pay again yet. 2) Check your email and bank/PayPal — pending payments usually clear or auto-refund in a few days. 3) If money was taken but no download arrived, contact the store where you paid (Gumroad/Ko-fi/Payhip) with your order email, and message us — we will help you get your file or a refund.";
+  else if(t.indexOf("refund")>-1||t.indexOf("return")>-1||t.indexOf("cancel")>-1)a="For a <b>refund or cancellation</b>, contact the store where you paid (Gumroad/Ko-fi/Payhip) with your order email. If the file is wrong or broken, message us first — we will fix or replace it.";
+  else if(t.indexOf("gift")>-1)a="Yes! Use the <b>Gift section</b> on this page: write their name and your message, preview the card, then buy. Add the same note at checkout so we include it.";
+  else if(t.indexOf("card")>-1||t.indexOf("sticker")>-1||t.indexOf("birthday")>-1||t.indexOf("new year")>-1)a="We have <b>Calm Cards US$6.99</b>, <b>Stickers US$4.99</b> and <b>Premium Birthday + New Year Cards US$9.99</b> — see Shop by category above.";
+  else if(t.indexOf("store")>-1||t.indexOf("shop")>-1||t.indexOf("where")>-1||t.indexOf("buy")>-1)a="You can buy safely on <b>Ko-fi, Gumroad or Payhip</b> — tap any Buy button. Designs are also on TeePublic, Threadless, Zazzle and Spreadshirt.";
+  else if(t.indexOf("contact")>-1||t.indexOf("support")>-1||t.indexOf("help")>-1||t.indexOf("problem")>-1||t.indexOf("issue")>-1)a="We are here to help. Tell me the problem — payment, download, product or store — and I will guide you step by step. For order issues keep your order email ready.";
+  else if(t.indexOf("bundle")>-1||t.indexOf("both")>-1)a="Best value: the <b>Bundle</b> US$24.99. <a href='https://ko-fi.com/s/0d6c8f84f5' target='_blank'><b>Get the bundle</b></a>";
   else if(t.indexOf("habit")>-1||t.indexOf("budget")>-1||t.indexOf("save")>-1)a="Take the <b>Habit + Budget Planner</b> US$9.99. <a href='https://ko-fi.com/s/d38aa0f1a8' target='_blank'><b>Get it here</b></a>";
   else if(t.indexOf("business")>-1||t.indexOf("invoice")>-1||t.indexOf("money")>-1||t.indexOf("profit")>-1)a="Take the <b>Small Business Bookkeeping Kit</b> US$19. <a href='https://ko-fi.com/s/3e4653e7c4' target='_blank'><b>Get it here</b></a>";
   else if(t.indexOf("coupon")>-1||t.indexOf("discount")>-1||t.indexOf("offer")>-1||t.indexOf("code")>-1)a="Use code <b>WELCOME20</b> at Gumroad checkout for <b>20% off</b> until 6 January 2027.";
@@ -1268,7 +1274,7 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
   else if(t.indexOf("print")>-1||t.indexOf("tablet")>-1||t.indexOf("pdf")>-1)a="The planner is a <b>7-page PDF</b>. Print at home on A4/Letter or write on a tablet.";
   else if(t.indexOf("pay")>-1||t.indexOf("paypal")>-1||t.indexOf("card")>-1)a="Payment is safe on <b>Gumroad or Ko-fi checkout</b>. Tap a Buy button and pay there; this site never takes your card.";
   else if(t.indexOf("hi")===0||t.indexOf("hello")>-1||t.indexOf("hey")>-1)a="Hi! Ask me about <b>business money</b>, <b>habits</b>, <b>budget</b>, prices or the discount code.";
-  else a="I can help with <b>business money</b>, <b>habits</b>, <b>budget</b>, prices, download and discount code. Tell me a little more.";
+  else a="I can help with <b>products, prices, payment problems, refunds, downloads, gifts, coupons and our stores</b>. Tell me a little more and I will guide you.";
   var me=document.createElement("div");me.className="ai-msg me";me.textContent=q;chat.appendChild(me);
   var w=document.createElement("div");w.className="ai-msg";w.innerHTML=a;chat.appendChild(w);w.scrollIntoView({behavior:"smooth",block:"nearest"});}
  var send=fresh("aiSend"),txt=document.getElementById("aiText");
