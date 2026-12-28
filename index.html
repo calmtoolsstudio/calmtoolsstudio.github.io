@@ -525,7 +525,7 @@ h2{margin-bottom:8px}
 </style></head><body><div id="progressBar"></div>
 <nav><div class="wrap">
 <a class="logo" href="#"><svg class="logo-mark" viewBox="0 0 64 64"><rect x="3" y="3" width="58" height="58" rx="16" fill="#0e7c7b" stroke="#141414" stroke-width="3"/><path d="M18 42c7-14 13-20 20-20 5 0 8 3 8 8" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/><path d="M18 48h28" stroke="#f2c14e" stroke-width="5.5" stroke-linecap="round"/><circle cx="46" cy="18" r="4.5" fill="#f2c14e"/></svg>Calm Tools Studio</a>
-<div class="links"><a href="#coupons" style="font-weight:950;color:#17202b;text-decoration:none;padding:10px 6px">🎟️ Coupons</a><button class="login-btn" id="loginBtn">👤 Login</button><span class="bell-wrap"><button class="bell-btn" id="bellBtn" aria-label="Notifications">🔔<span class="bell-count" id="bellCount">3</span></button>
+<div class="links"><a href="#coupons" style="font-weight:950;color:#17202b;text-decoration:none;padding:10px 6px">🎟️ Coupons</a><a href="#gift" style="font-weight:950;color:#17202b;text-decoration:none;padding:10px 6px">🎁 Gift</a><button class="login-btn" id="loginBtn">👤 Login</button><span class="bell-wrap"><button class="bell-btn" id="bellBtn" aria-label="Notifications">🔔<span class="bell-count" id="bellCount">3</span></button>
 <span class="notif-panel" id="notifPanel"><h4>🔔 Notifications</h4>
 <span class="notif-item" style="display:block">🎁 New: Bundle offer is live — save US$4</span>
 <span class="notif-item" style="display:block">🤖 AI helper added — ask for a recommendation</span>
@@ -632,6 +632,38 @@ h2{margin-bottom:8px}
 <div style="text-align:center"><div class="cat-price"><span class="price-val" data-usd="19">US$19</span></div>
 <a class="btn main" href="https://calmtoolsstudio.gumroad.com/l/small-business-bookkeeping" target="_blank" rel="noopener">Buy bestseller</a></div>
 </div></div></section>
+<section id="gift" style="padding:26px 0"><div class="wrap"><div style="background:#141414;color:#fff6e5;border-radius:24px;padding:28px;border:3px solid #141414">
+<h2 style="color:#ffcf3f;margin:0 0 8px">🎁 Send it as a gift</h2>
+<p>Buying for someone special? Add their name and your message — preview your gift card live, then buy securely. We will include your note with the gift.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px">
+<div>
+<label style="display:block;margin:8px 0">Their name<br><input id="giftName" placeholder="e.g. Priya" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></label>
+<label style="display:block;margin:8px 0">Your message<br><textarea id="giftMsg" rows="3" placeholder="Happy Birthday! Wishing you calm money and better days." style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></textarea></label>
+<label style="display:block;margin:8px 0">From<br><input id="giftFrom" placeholder="Your name" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></label>
+<label style="display:block;margin:8px 0">Choose product<br><select id="giftProduct" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px">
+<option value="https://ko-fi.com/s/f6f5b51034">Premium Birthday + New Year Cards — US$9.99</option>
+<option value="https://ko-fi.com/s/0d6c8f84f5">Calm Money Bundle — US$24.99</option>
+<option value="https://ko-fi.com/s/d38aa0f1a8">Habit Tracker + Budget Planner — US$9.99</option>
+<option value="https://ko-fi.com/s/c4de01b1f5">Calm Cards Printable Pack — US$6.99</option>
+</select></label>
+<a id="giftBuy" href="https://ko-fi.com/s/f6f5b51034" target="_blank" rel="noopener" style="display:inline-block;background:#ffcf3f;color:#141414;font-weight:950;padding:14px 22px;border-radius:999px;margin-top:10px">Buy this gift →</a>
+<p style="font-size:14px;opacity:.85">At checkout, add the name and message in the note box so we include it exactly as you wrote.</p>
+</div>
+<div id="giftPreview" style="background:linear-gradient(135deg,#101b33,#1d2f52);border:2px solid #d4af37;border-radius:20px;padding:28px;text-align:center;min-height:300px;display:flex;flex-direction:column;justify-content:center">
+<div style="color:#d4af37;letter-spacing:.2em;font-weight:900">A GIFT FOR YOU</div>
+<div id="giftPrevName" style="font-size:38px;font-weight:950;color:#fff;margin:14px 0">For Someone Special</div>
+<div id="giftPrevMsg" style="color:#f5e6b8;font-size:18px">Your message will appear here.</div>
+<div id="giftPrevFrom" style="color:#fff;margin-top:18px">— With love</div>
+<div style="color:#d4af37;margin-top:22px;font-weight:800">Calm Tools Studio</div>
+</div></div></div></div></section>
+<script>
+(function(){function u(){var n=document.getElementById('giftName'),m=document.getElementById('giftMsg'),f=document.getElementById('giftFrom'),p=document.getElementById('giftProduct');
+document.getElementById('giftPrevName').textContent=n.value?('For '+n.value):'For Someone Special';
+document.getElementById('giftPrevMsg').textContent=m.value||'Your message will appear here.';
+document.getElementById('giftPrevFrom').textContent=f.value?('— '+f.value):'— With love';
+document.getElementById('giftBuy').href=p.value;}
+['giftName','giftMsg','giftFrom','giftProduct'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('input',u);e.addEventListener('change',u)});u();})();
+</script>
 <section id="segments" style="padding-top:10px"><div class="wrap">
 <h2>🛍️ Shop by category</h2><p class="sub">Our own cards, stickers and e-books — tap a category, tap a design, buy it.</p>
 <div id="segBtns" style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0"></div>
