@@ -609,120 +609,11 @@ html{scroll-padding-top:110px}section{scroll-margin-top:110px}
 <p style="margin-top:20px"><a class="btn teal" href="https://calmtoolsstudio.gumroad.com/l/habit-budget-planner" target="_blank" rel="noopener">Buy on Gumroad</a> <a class="btn main" href="https://ko-fi.com/s/d38aa0f1a8" target="_blank" rel="noopener">Buy on Ko-fi</a></p>
 </div></article>
 </div></div></section>
-
-
-
-<section style="padding-top:10px"><div class="wrap"><div class="bundle">
-<div><h3>🎁 Get both together — Bundle</h3>
-<p>Bookkeeping Kit + Habit &amp; Budget Planner in one download. Business money and personal planning, sorted together.</p><ul><li>✅ Bookkeeping Kit — Excel + Google Sheets</li><li>✅ Habit + Budget Planner — printable PDF</li><li>✅ Instant download · free updates</li></ul></div>
-<div style="text-align:center"><div class="price" style="color:#ffffff"><s style="color:#ffd6e8"><span class="price-val" data-usd="28.99" style="color:#ffd6e8">US$28.99</span></s> <span class="price-val" data-usd="24.99" style="color:#f5c044">US$24.99</span></div>
-<p style="margin:14px 0"><a class="btn main" href="https://ko-fi.com/s/0d6c8f84f5" target="_blank" rel="noopener">Get the bundle on Ko-fi</a></p></div>
-</div></div></section>
-
-
-
-<section id="coupons" style="padding-top:10px"><div class="wrap"><div class="coupon-box">
-<span class="cat-tag">🎟️ COUPONS</span>
-<h2 style="margin-top:10px">Buy, redeem &amp; check your coupon</h2>
-<p class="sub">Gift a Calm Tools Studio coupon, use a code at checkout, or check how much balance is left. Use your code at Gumroad / Ko-fi checkout.</p>
-<div class="coupon-grid">
-<div class="coupon-card"><h3>🛒 Buy a coupon</h3><p>Pick an amount. After payment, your coupon code arrives by email — gift it or keep it for later.</p>
-<div class="coupon-amt" id="couponAmt"><button data-amt="10">US$10</button><button data-amt="25" class="sel">US$25</button><button data-amt="50">US$50</button></div>
-<button class="btn main" id="couponBuy" style="width:100%">Buy US$25 coupon</button><p class="coupon-msg" id="couponBuyMsg"></p></div>
-<div class="coupon-card"><h3>🎁 Redeem a coupon</h3><p>Got a code? Type it here, then use the same code at Gumroad / Ko-fi checkout — discount applies instantly.</p>
-<input id="redeemCode" placeholder="Enter coupon code · try CALM10"><button class="btn main" id="redeemBtn" style="width:100%">Redeem coupon</button><p class="coupon-msg" id="redeemMsg"></p></div>
-<div class="coupon-card"><h3>💰 Check coupon balance</h3><p>Enter your coupon code and the email it was sent to. We show the remaining balance and expiry.</p>
-<input id="balCode" placeholder="Coupon code"><input id="balEmail" type="email" placeholder="Your email address"><button class="btn main" id="balBtn" style="width:100%">Check balance</button><p class="coupon-msg" id="balMsg"></p></div>
-</div>
-<div class="coupon-ticket"><div><div style="font-weight:900">CALM TOOLS STUDIO · GIFT COUPON</div><div class="big" id="ticketAmt">US$25</div><div style="font-weight:700;color:#e8e8e8">Use on any template, planner or bundle</div></div><div class="code">CALM-XXXX-XXXX</div></div>
-</div></div></section>
-
-<section style="padding-top:10px"><div class="wrap"><div class="best-strip">
-<div class="trophy">🏆</div>
-<div style="flex:1;min-width:260px"><span class="cat-tag">FEATURED</span>
-<h3>Small Business Bookkeeping Kit</h3>
-<p style="font-weight:700;margin-top:8px">Our featured tool for small business money — dashboard, invoices and monthly Profit & Loss in one file.</p></div>
-<div style="text-align:center"><div class="cat-price"><span class="price-val" data-usd="19">US$19</span></div>
-<a class="btn main" href="https://calmtoolsstudio.gumroad.com/l/small-business-bookkeeping" target="_blank" rel="noopener">Buy featured kit</a></div>
-</div></div></section>
-<section id="calendar" style="padding:26px 0"><div class="wrap"><h2>📅 Your year, calmly planned</h2><p>Tap a month — it opens with its own season theme and special festival days.</p><div id="monthBtns" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"></div><div id="calBox" style="color:#fff;border-radius:20px;padding:20px;overflow:hidden;position:relative;transition:background .6s"></div></div></section>
-<style>@keyframes calFloat{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}#calBox .today{animation:calFloat 2.4s ease-in-out infinite}.mbtn{border:0;border-radius:999px;padding:9px 15px;font-weight:800;cursor:pointer;background:#e8eef4;color:#17202b}.mbtn.on{background:#17202b;color:#f5c044}#calBox,#calBox p,#calBox h3,#calBox span{color:#fff}</style>
-<script>(function(){
-var themes=[
-["❄️ Winter","linear-gradient(135deg,#17202b,#33526b)"],["💝 Love Month","linear-gradient(135deg,#4a1230,#c2185b)"],["🌸 Spring","linear-gradient(135deg,#1d4a2a,#43a047)"],["🌷 Bloom","linear-gradient(135deg,#4a2a5a,#8e5bb5)"],["☀️ Early Summer","linear-gradient(135deg,#7a4a00,#e69c00)"],["🌞 Summer","linear-gradient(135deg,#8a3b00,#f07b1d)"],["🏖️ High Summer","linear-gradient(135deg,#00566b,#00a3b8)"],["🌻 Late Summer","linear-gradient(135deg,#6b5a00,#c9a227)"],["🍂 Autumn","linear-gradient(135deg,#5a2d00,#b45f06)"],["🎃 Halloween Month","linear-gradient(135deg,#241033,#6a1b9a)"],["🍁 Late Autumn","linear-gradient(135deg,#4a2400,#8d5a13)"],["🎄 Festive","linear-gradient(135deg,#0d3b2e,#b71c1c)"]];
-var special={"0-1":"🎉 New Year","1-14":"💝 Valentine's Day","2-8":"🌸 Women's Day","2-17":"☘️ St Patrick's Day","3-22":"🌍 Earth Day","4-1":"🌼 May Day","5-21":"☀️ Summer Solstice","9-31":"🎃 Halloween","10-11":"🕊️ Remembrance Day","11-25":"🎄 Christmas","11-26":"🎁 Boxing Day","11-31":"🎆 New Year's Eve"};
-var now=new Date(),year=now.getFullYear();
-var btns=document.getElementById("monthBtns");
-function render(m){
- [].forEach.call(btns.children,function(b,i){b.className="mbtn"+(i===m?" on":"")});
- var box=document.getElementById("calBox");box.style.background=themes[m][1];box.style.boxShadow='0 24px 60px rgba(0,0,0,.28), inset 0 0 0 6px rgba(255,255,255,.18)';box.style.border='1px solid rgba(255,255,255,.35)';box.style.color='#fff';
- var first=new Date(year,m,1).getDay(),days=new Date(year,m+1,0).getDate(),notes=[];
- var name=new Date(year,m,1).toLocaleString(undefined,{month:"long"});
- var html="<div style='display:flex;justify-content:space-between;align-items:center;gap:12px'><div><div style='font-size:13px;letter-spacing:3px;opacity:.85'>"+themes[m][0].toUpperCase()+"</div><h3 style='margin:2px 0 4px;font-size:38px;line-height:1;color:#fff'>"+name+" <span style='opacity:.75;font-size:24px'>"+year+"</span></h3><p style='margin:0;opacity:.92'>Special festival days shine in pink ✨</p></div><div class='today' style='font-size:64px'>"+themes[m][0].split(" ")[0]+"</div></div><div style='background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:14px;margin-top:16px;display:grid;grid-template-columns:repeat(7,1fr);gap:7px;text-align:center'>";
- ["SUN","MON","TUE","WED","THU","FRI","SAT"].forEach(function(d,i){html+="<b style='letter-spacing:1px;"+(i===0?"color:#ffb3c2":"")+"'>"+d+"</b>"});
- for(var i=0;i<first;i++)html+="<span></span>";
- for(var d=1;d<=days;d++){var today=m===now.getMonth()&&d===now.getDate();var sp=special[m+"-"+d];if(sp)notes.push(d+" — "+sp);
-  html+="<span class='"+(today?"today":"")+"' title='"+(sp||"")+"' style='padding:11px 0;border-radius:12px;font-size:16px;"+(today?"background:#f5c044;color:#17202b;font-weight:900":sp?"background:#ff4d8d;color:#fff;font-weight:900;box-shadow:0 0 14px rgba(255,77,141,.8)":"background:rgba(255,255,255,.14)")+"'>"+d+(sp?" ✨":"")+"</span>"}
- html+="</div>"+(notes.length?"<p style='margin:14px 0 0;font-weight:700'>✨ Special this month: "+notes.join(" · ")+"</p>":"<p style='margin:14px 0 0'>A calm month — one small step every day.</p>");
- box.innerHTML=html;
-}
-for(var m=0;m<12;m++){(function(m){var b=document.createElement("button");b.className="mbtn";b.textContent=new Date(year,m,1).toLocaleString(undefined,{month:"short"})+" "+themes[m][0].split(" ")[0];b.onclick=function(){render(m)};btns.appendChild(b)})(m)}
-render(now.getMonth());
-})();</script>
-<section id="demo" style="padding:26px 0"><div class="wrap"><h2>👀 See the demo</h2><p>Real pages from our files — this is exactly how your download looks inside.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
-<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_dashboard.png" alt="Bookkeeping dashboard demo" style="width:100%;border-radius:12px"><b>Bookkeeping Dashboard</b><p>Income, profit and invoices at a glance.</p></div>
-<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_habit.png" alt="Habit tracker demo" style="width:100%;border-radius:12px"><b>Monthly Habit Tracker</b><p>Tick your habits, watch the month fill up.</p></div>
-<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_budget.png" alt="Budget planner demo" style="width:100%;border-radius:12px"><b>Monthly Budget</b><p>Plan spending, savings and debt calmly.</p></div>
-<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/newyear_premium.jpg" alt="Premium New Year 2027 card demo" style="width:100%;border-radius:12px"><b>Premium New Year 2027 Card</b><p>“Better days, calmer money — may your year shine as bright as you make others feel.”</p></div>
-</div></div></section>
-<section id="guides" style="padding:26px 0"><div class="wrap"><h2>📚 Free guides</h2><p>Helpful, simple guides — read free, use the tools when you are ready.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
-<a href="/guides/habit-tracker-printable.html" style="background:#fff;border:3px solid #141414;border-radius:18px;padding:20px;font-weight:900">Habit Tracker Printable Guide →</a>
-<a href="/guides/budget-planner-printable.html" style="background:#fff;border:3px solid #141414;border-radius:18px;padding:20px;font-weight:900">Budget Planner Printable Guide →</a>
-<a href="/guides/small-business-bookkeeping-spreadsheet.html" style="background:#fff;border:3px solid #141414;border-radius:18px;padding:20px;font-weight:900">Bookkeeping Spreadsheet Guide →</a></div></div></section><section id="gift" style="padding:26px 0"><div class="wrap"><div style="background:#141414;color:#fff6e5;border-radius:24px;padding:28px;border:3px solid #141414">
-<h2 style="color:#ffcf3f;margin:0 0 8px">🎁 Send it as a gift</h2>
-<p>Buying for someone special? Add their name and your message — preview your gift card live, then buy securely. We will include your note with the gift.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px">
-<div>
-<label style="display:block;margin:8px 0">Their name<br><input id="giftName" placeholder="e.g. Priya" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></label>
-<label style="display:block;margin:8px 0">Your message<br><textarea id="giftMsg" rows="3" placeholder="Happy Birthday! Wishing you calm money and better days." style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></textarea></label>
-<label style="display:block;margin:8px 0">From<br><input id="giftFrom" placeholder="Your name" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></label>
-<label style="display:block;margin:8px 0">Choose product<br><select id="giftProduct" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px">
-<option value="https://ko-fi.com/s/f6f5b51034">Premium Birthday + New Year Cards — US$9.99</option>
-<option value="https://ko-fi.com/s/0d6c8f84f5">Calm Money Bundle — US$24.99</option>
-<option value="https://ko-fi.com/s/d38aa0f1a8">Habit Tracker + Budget Planner — US$9.99</option>
-<option value="https://ko-fi.com/s/c4de01b1f5">Calm Cards Printable Pack — US$6.99</option>
-</select></label>
-<a id="giftBuy" href="https://ko-fi.com/s/f6f5b51034" target="_blank" rel="noopener" style="display:inline-block;background:#ffcf3f;color:#141414;font-weight:950;padding:14px 22px;border-radius:999px;margin-top:10px">Buy this gift →</a>
-<p style="font-size:14px;opacity:.85">At checkout, add the name and message in the note box so we include it exactly as you wrote.</p>
-</div>
-<div id="giftPreview" style="background:linear-gradient(135deg,#101b33,#1d2f52);border:2px solid #d4af37;border-radius:20px;padding:28px;text-align:center;min-height:300px;display:flex;flex-direction:column;justify-content:center">
-<div style="color:#d4af37;letter-spacing:.2em;font-weight:900">A GIFT FOR YOU</div>
-<div id="giftPrevName" style="font-size:38px;font-weight:950;color:#fff;margin:14px 0">For Someone Special</div>
-<div id="giftPrevMsg" style="color:#f5e6b8;font-size:18px">May your days be calm, your heart full, and your dreams closer than ever.</div>
-<div id="giftPrevFrom" style="color:#fff;margin-top:18px">— With love</div>
-<div style="color:#d4af37;margin-top:22px;font-weight:800">Calm Tools Studio</div>
-</div></div></div></div></section>
-<script>
-(function(){function u(){var n=document.getElementById('giftName'),m=document.getElementById('giftMsg'),f=document.getElementById('giftFrom'),p=document.getElementById('giftProduct');
-document.getElementById('giftPrevName').textContent=n.value?('For '+n.value):'For Someone Special';
-document.getElementById('giftPrevMsg').textContent=m.value||'May your days be calm, your heart full, and your dreams closer than ever.';
-document.getElementById('giftPrevFrom').textContent=f.value?('— '+f.value):'— With love';
-document.getElementById('giftBuy').href=p.value;}
-['giftName','giftMsg','giftFrom','giftProduct'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('input',u);e.addEventListener('change',u)});u();})();
-</script>
 <section id="segments" style="padding-top:10px"><div class="wrap">
 <h2>🛍️ Shop by category</h2><p class="sub">Our own cards, stickers and e-books — tap a category, tap a design, buy it.</p>
 <div id="segBtns" style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0"></div>
 <div id="segGrid" class="cat-grid"></div>
 </div></section>
-<div id="segPage" class="page-view"><div class="page-inner">
-<button class="btn main" id="segBack">← Back</button>
-<div id="segArt" style="font-size:90px;text-align:center;padding:30px"></div>
-<h2 id="segTitle"></h2><p class="sub" id="segDesc"></p>
-<p id="segPrice" style="font-weight:950;font-size:24px"></p>
-<p id="segBuy"></p>
-<h3 style="margin-top:24px">More in this category</h3><div id="segMore" class="cat-grid"></div>
-</div></div>
 <section id="catalog" style="padding-top:10px"><div class="wrap">
 <h2>🛍️ All products</h2><p class="sub">Our live tools, plus what is coming next.</p>
 <div class="cat-tools">
@@ -761,23 +652,56 @@ document.getElementById('giftBuy').href=p.value;}
 </div>
 <p id="catEmpty" style="display:none;font-weight:850;margin-top:24px">No product found. Try another word, or ask the AI helper 🤖</p>
 </div></section>
-<section id="calculator" style="padding-top:10px"><div class="wrap">
-<h2>Try the profit calculator</h2><p class="sub">Slide the numbers — this is exactly what the Bookkeeping Kit does for you automatically.</p>
-<div class="calc" style="margin-top:40px">
-<div>
-<label>Monthly income: <span id="incVal">$3,000</span></label>
-<input type="range" id="inc" min="0" max="20000" step="50" value="3000">
-<label>Monthly expenses: <span id="expVal">$900</span></label>
-<input type="range" id="exp" min="0" max="20000" step="50" value="900">
-<label>Unpaid invoices: <span id="invVal">$650</span></label>
-<input type="range" id="inv" min="0" max="10000" step="50" value="650">
-</div>
-<div class="out"><span>Your net profit</span><b id="profitOut">$2,100</b>
-<p id="marginOut" style="margin-top:12px;color:#d8d8d8">Profit margin 70.0% · $650 still to collect</p>
-<p style="margin-top:20px"><a class="btn main" href="https://calmtoolsstudio.gumroad.com/l/small-business-bookkeeping" target="_blank" rel="noopener">Get the kit</a></p></div>
+<section id="demo" style="padding:26px 0"><div class="wrap"><h2>👀 See the demo</h2><p>Real pages from our files — this is exactly how your download looks inside.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
+<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_dashboard.png" alt="Bookkeeping dashboard demo" style="width:100%;border-radius:12px"><b>Bookkeeping Dashboard</b><p>Income, profit and invoices at a glance.</p></div>
+<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_habit.png" alt="Habit tracker demo" style="width:100%;border-radius:12px"><b>Monthly Habit Tracker</b><p>Tick your habits, watch the month fill up.</p></div>
+<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/demo_budget.png" alt="Budget planner demo" style="width:100%;border-radius:12px"><b>Monthly Budget</b><p>Plan spending, savings and debt calmly.</p></div>
+<div style="background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)"><img src="img/newyear_premium.jpg" alt="Premium New Year 2027 card demo" style="width:100%;border-radius:12px"><b>Premium New Year 2027 Card</b><p>“Better days, calmer money — may your year shine as bright as you make others feel.”</p></div>
 </div></div></section>
-
-
+<section id="gift" style="padding:26px 0"><div class="wrap"><div style="background:#141414;color:#fff6e5;border-radius:24px;padding:28px;border:3px solid #141414">
+<h2 style="color:#ffcf3f;margin:0 0 8px">🎁 Send it as a gift</h2>
+<p>Buying for someone special? Add their name and your message — preview your gift card live, then buy securely. We will include your note with the gift.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px">
+<div>
+<label style="display:block;margin:8px 0">Their name<br><input id="giftName" placeholder="e.g. Priya" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></label>
+<label style="display:block;margin:8px 0">Your message<br><textarea id="giftMsg" rows="3" placeholder="Happy Birthday! Wishing you calm money and better days." style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></textarea></label>
+<label style="display:block;margin:8px 0">From<br><input id="giftFrom" placeholder="Your name" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px"></label>
+<label style="display:block;margin:8px 0">Choose product<br><select id="giftProduct" style="width:100%;padding:12px;border-radius:12px;border:2px solid #ffcf3f;font-size:16px">
+<option value="https://ko-fi.com/s/f6f5b51034">Premium Birthday + New Year Cards — US$9.99</option>
+<option value="https://ko-fi.com/s/0d6c8f84f5">Calm Money Bundle — US$24.99</option>
+<option value="https://ko-fi.com/s/d38aa0f1a8">Habit Tracker + Budget Planner — US$9.99</option>
+<option value="https://ko-fi.com/s/c4de01b1f5">Calm Cards Printable Pack — US$6.99</option>
+</select></label>
+<a id="giftBuy" href="https://ko-fi.com/s/f6f5b51034" target="_blank" rel="noopener" style="display:inline-block;background:#ffcf3f;color:#141414;font-weight:950;padding:14px 22px;border-radius:999px;margin-top:10px">Buy this gift →</a>
+<p style="font-size:14px;opacity:.85">At checkout, add the name and message in the note box so we include it exactly as you wrote.</p>
+</div>
+<div id="giftPreview" style="background:linear-gradient(135deg,#101b33,#1d2f52);border:2px solid #d4af37;border-radius:20px;padding:28px;text-align:center;min-height:300px;display:flex;flex-direction:column;justify-content:center">
+<div style="color:#d4af37;letter-spacing:.2em;font-weight:900">A GIFT FOR YOU</div>
+<div id="giftPrevName" style="font-size:38px;font-weight:950;color:#fff;margin:14px 0">For Someone Special</div>
+<div id="giftPrevMsg" style="color:#f5e6b8;font-size:18px">May your days be calm, your heart full, and your dreams closer than ever.</div>
+<div id="giftPrevFrom" style="color:#fff;margin-top:18px">— With love</div>
+<div style="color:#d4af37;margin-top:22px;font-weight:800">Calm Tools Studio</div>
+</div></div></div></div></section>
+<section id="coupons" style="padding-top:10px"><div class="wrap"><div class="coupon-box">
+<span class="cat-tag">🎟️ COUPONS</span>
+<h2 style="margin-top:10px">Buy, redeem &amp; check your coupon</h2>
+<p class="sub">Gift a Calm Tools Studio coupon, use a code at checkout, or check how much balance is left. Use your code at Gumroad / Ko-fi checkout.</p>
+<div class="coupon-grid">
+<div class="coupon-card"><h3>🛒 Buy a coupon</h3><p>Pick an amount. After payment, your coupon code arrives by email — gift it or keep it for later.</p>
+<div class="coupon-amt" id="couponAmt"><button data-amt="10">US$10</button><button data-amt="25" class="sel">US$25</button><button data-amt="50">US$50</button></div>
+<button class="btn main" id="couponBuy" style="width:100%">Buy US$25 coupon</button><p class="coupon-msg" id="couponBuyMsg"></p></div>
+<div class="coupon-card"><h3>🎁 Redeem a coupon</h3><p>Got a code? Type it here, then use the same code at Gumroad / Ko-fi checkout — discount applies instantly.</p>
+<input id="redeemCode" placeholder="Enter coupon code · try CALM10"><button class="btn main" id="redeemBtn" style="width:100%">Redeem coupon</button><p class="coupon-msg" id="redeemMsg"></p></div>
+<div class="coupon-card"><h3>💰 Check coupon balance</h3><p>Enter your coupon code and the email it was sent to. We show the remaining balance and expiry.</p>
+<input id="balCode" placeholder="Coupon code"><input id="balEmail" type="email" placeholder="Your email address"><button class="btn main" id="balBtn" style="width:100%">Check balance</button><p class="coupon-msg" id="balMsg"></p></div>
+</div>
+<div class="coupon-ticket"><div><div style="font-weight:900">CALM TOOLS STUDIO · GIFT COUPON</div><div class="big" id="ticketAmt">US$25</div><div style="font-weight:700;color:#e8e8e8">Use on any template, planner or bundle</div></div><div class="code">CALM-XXXX-XXXX</div></div>
+</div></div></section>
+<section id="calendar" style="padding:26px 0"><div class="wrap"><h2>📅 Your year, calmly planned</h2><p>Tap a month — it opens with its own season theme and special festival days.</p><div id="monthBtns" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"></div><div id="calBox" style="color:#fff;border-radius:20px;padding:20px;overflow:hidden;position:relative;transition:background .6s"></div></div></section>
+<section id="guides" style="padding:26px 0"><div class="wrap"><h2>📚 Free guides</h2><p>Helpful, simple guides — read free, use the tools when you are ready.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
+<a href="/guides/habit-tracker-printable.html" style="background:#fff;border:3px solid #141414;border-radius:18px;padding:20px;font-weight:900">Habit Tracker Printable Guide →</a>
+<a href="/guides/budget-planner-printable.html" style="background:#fff;border:3px solid #141414;border-radius:18px;padding:20px;font-weight:900">Budget Planner Printable Guide →</a>
+<a href="/guides/small-business-bookkeeping-spreadsheet.html" style="background:#fff;border:3px solid #141414;border-radius:18px;padding:20px;font-weight:900">Bookkeeping Spreadsheet Guide →</a></div></div></section>
 <section id="stores" style="padding-top:20px"><div class="wrap">
 <h2>Everywhere you shop</h2><p class="sub">One brand, everywhere we sell.</p>
 
@@ -796,6 +720,119 @@ document.getElementById('giftBuy').href=p.value;}
 <a class="store" href="https://www.pinterest.com/calmtoolsstudio/" target="_blank" rel="noopener"><span class="ini" style="background:#b71c1c;color:#fff">P</span><span class="store-text"><b style="color:#141414">Pinterest</b><span style="color:#2b2b2b">Daily pins · Calm Tools Studio</span></span></a>
 </div>
 </div></section>
+<section id="reviews" style="padding-top:10px"><div class="wrap">
+<h2>Why Calm Tools Studio</h2><p class="sub">Simple tools, instant download, no subscription.</p>
+<div class="rev-grid">
+<article class="rev-card"><div class="stars">✓</div>
+<p>Dashboard shows income, expenses and profit in one place.</p>
+<div class="rev-who"><span class="rev-ava" style="background:#0e7c7b">S</span><span><b>Bookkeeping dashboard</b><span>Bookkeeping Kit</span></span></div></article>
+<article class="rev-card"><div class="stars">✓</div>
+<p>A simple habit tracker you can actually use every day.</p>
+<div class="rev-who"><span class="rev-ava" style="background:#ff5d73">P</span><span><b>Habit + budget pages</b><span>Habit + Budget Planner</span></span></div></article>
+<article class="rev-card"><div class="stars">✓</div>
+<p>Invoices, expenses and profit — calculated automatically.</p>
+<div class="rev-who"><span class="rev-ava" style="background:#6d28d9">F</span><span><b>Instant download</b><span>Bookkeeping Kit</span></span></div></article>
+</div>
+<div class="rev-summary"><span>⭐ Calm Tools Studio</span><span>⬇️ Instant download</span><span>🔁 Free updates</span><span>🌍 Works worldwide</span></div>
+</div></section>
+<section id="calculator" style="padding-top:10px"><div class="wrap">
+<h2>Try the profit calculator</h2><p class="sub">Slide the numbers — this is exactly what the Bookkeeping Kit does for you automatically.</p>
+<div class="calc" style="margin-top:40px">
+<div>
+<label>Monthly income: <span id="incVal">$3,000</span></label>
+<input type="range" id="inc" min="0" max="20000" step="50" value="3000">
+<label>Monthly expenses: <span id="expVal">$900</span></label>
+<input type="range" id="exp" min="0" max="20000" step="50" value="900">
+<label>Unpaid invoices: <span id="invVal">$650</span></label>
+<input type="range" id="inv" min="0" max="10000" step="50" value="650">
+</div>
+<div class="out"><span>Your net profit</span><b id="profitOut">$2,100</b>
+<p id="marginOut" style="margin-top:12px;color:#d8d8d8">Profit margin 70.0% · $650 still to collect</p>
+<p style="margin-top:20px"><a class="btn main" href="https://calmtoolsstudio.gumroad.com/l/small-business-bookkeeping" target="_blank" rel="noopener">Get the kit</a></p></div>
+</div></div></section>
+<section id="notify" style="padding-top:10px"><div class="wrap"><div class="push-box">
+<h2>🔔 Get notified on your phone / computer</h2>
+<p>New product or offer? Join the email list above and we will send the news to you.</p>
+<div class="push-steps"><span>1️⃣ Tap the button</span><span>2️⃣ Allow notifications</span><span>3️⃣ New product = instant alert</span></div>
+<button class="btn main" id="pushBtn">🔔 Get notified</button>
+<p id="pushMsg" style="font-weight:900"></p>
+</div></div></section>
+<section id="faq" style="padding-top:20px"><div class="wrap">
+<h2>Quick questions</h2><p class="sub"></p>
+<details open><summary>How do I get my template?</summary><p>Instant download after checkout. Nothing ships physically.</p></details>
+<details open><summary>What do I need?</summary><p>Excel or Google Sheets for the kit; a PDF reader for the planner.</p></details>
+<details open><summary>Is this tax advice?</summary><p>No — record-keeping templates only, not tax or accounting advice.</p></details>
+</div></section>
+
+
+
+<section style="padding-top:10px"><div class="wrap"><div class="bundle">
+<div><h3>🎁 Get both together — Bundle</h3>
+<p>Bookkeeping Kit + Habit &amp; Budget Planner in one download. Business money and personal planning, sorted together.</p><ul><li>✅ Bookkeeping Kit — Excel + Google Sheets</li><li>✅ Habit + Budget Planner — printable PDF</li><li>✅ Instant download · free updates</li></ul></div>
+<div style="text-align:center"><div class="price" style="color:#ffffff"><s style="color:#ffd6e8"><span class="price-val" data-usd="28.99" style="color:#ffd6e8">US$28.99</span></s> <span class="price-val" data-usd="24.99" style="color:#f5c044">US$24.99</span></div>
+<p style="margin:14px 0"><a class="btn main" href="https://ko-fi.com/s/0d6c8f84f5" target="_blank" rel="noopener">Get the bundle on Ko-fi</a></p></div>
+</div></div></section>
+
+
+
+
+
+<section style="padding-top:10px"><div class="wrap"><div class="best-strip">
+<div class="trophy">🏆</div>
+<div style="flex:1;min-width:260px"><span class="cat-tag">FEATURED</span>
+<h3>Small Business Bookkeeping Kit</h3>
+<p style="font-weight:700;margin-top:8px">Our featured tool for small business money — dashboard, invoices and monthly Profit & Loss in one file.</p></div>
+<div style="text-align:center"><div class="cat-price"><span class="price-val" data-usd="19">US$19</span></div>
+<a class="btn main" href="https://calmtoolsstudio.gumroad.com/l/small-business-bookkeeping" target="_blank" rel="noopener">Buy featured kit</a></div>
+</div></div></section>
+
+<style>@keyframes calFloat{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}#calBox .today{animation:calFloat 2.4s ease-in-out infinite}.mbtn{border:0;border-radius:999px;padding:9px 15px;font-weight:800;cursor:pointer;background:#e8eef4;color:#17202b}.mbtn.on{background:#17202b;color:#f5c044}#calBox,#calBox p,#calBox h3,#calBox span{color:#fff}</style>
+<script>(function(){
+var themes=[
+["❄️ Winter","linear-gradient(135deg,#17202b,#33526b)"],["💝 Love Month","linear-gradient(135deg,#4a1230,#c2185b)"],["🌸 Spring","linear-gradient(135deg,#1d4a2a,#43a047)"],["🌷 Bloom","linear-gradient(135deg,#4a2a5a,#8e5bb5)"],["☀️ Early Summer","linear-gradient(135deg,#7a4a00,#e69c00)"],["🌞 Summer","linear-gradient(135deg,#8a3b00,#f07b1d)"],["🏖️ High Summer","linear-gradient(135deg,#00566b,#00a3b8)"],["🌻 Late Summer","linear-gradient(135deg,#6b5a00,#c9a227)"],["🍂 Autumn","linear-gradient(135deg,#5a2d00,#b45f06)"],["🎃 Halloween Month","linear-gradient(135deg,#241033,#6a1b9a)"],["🍁 Late Autumn","linear-gradient(135deg,#4a2400,#8d5a13)"],["🎄 Festive","linear-gradient(135deg,#0d3b2e,#b71c1c)"]];
+var special={"0-1":"🎉 New Year","1-14":"💝 Valentine's Day","2-8":"🌸 Women's Day","2-17":"☘️ St Patrick's Day","3-22":"🌍 Earth Day","4-1":"🌼 May Day","5-21":"☀️ Summer Solstice","9-31":"🎃 Halloween","10-11":"🕊️ Remembrance Day","11-25":"🎄 Christmas","11-26":"🎁 Boxing Day","11-31":"🎆 New Year's Eve"};
+var now=new Date(),year=now.getFullYear();
+var btns=document.getElementById("monthBtns");
+function render(m){
+ [].forEach.call(btns.children,function(b,i){b.className="mbtn"+(i===m?" on":"")});
+ var box=document.getElementById("calBox");box.style.background=themes[m][1];box.style.boxShadow='0 24px 60px rgba(0,0,0,.28), inset 0 0 0 6px rgba(255,255,255,.18)';box.style.border='1px solid rgba(255,255,255,.35)';box.style.color='#fff';
+ var first=new Date(year,m,1).getDay(),days=new Date(year,m+1,0).getDate(),notes=[];
+ var name=new Date(year,m,1).toLocaleString(undefined,{month:"long"});
+ var html="<div style='display:flex;justify-content:space-between;align-items:center;gap:12px'><div><div style='font-size:13px;letter-spacing:3px;opacity:.85'>"+themes[m][0].toUpperCase()+"</div><h3 style='margin:2px 0 4px;font-size:38px;line-height:1;color:#fff'>"+name+" <span style='opacity:.75;font-size:24px'>"+year+"</span></h3><p style='margin:0;opacity:.92'>Special festival days shine in pink ✨</p></div><div class='today' style='font-size:64px'>"+themes[m][0].split(" ")[0]+"</div></div><div style='background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:14px;margin-top:16px;display:grid;grid-template-columns:repeat(7,1fr);gap:7px;text-align:center'>";
+ ["SUN","MON","TUE","WED","THU","FRI","SAT"].forEach(function(d,i){html+="<b style='letter-spacing:1px;"+(i===0?"color:#ffb3c2":"")+"'>"+d+"</b>"});
+ for(var i=0;i<first;i++)html+="<span></span>";
+ for(var d=1;d<=days;d++){var today=m===now.getMonth()&&d===now.getDate();var sp=special[m+"-"+d];if(sp)notes.push(d+" — "+sp);
+  html+="<span class='"+(today?"today":"")+"' title='"+(sp||"")+"' style='padding:11px 0;border-radius:12px;font-size:16px;"+(today?"background:#f5c044;color:#17202b;font-weight:900":sp?"background:#ff4d8d;color:#fff;font-weight:900;box-shadow:0 0 14px rgba(255,77,141,.8)":"background:rgba(255,255,255,.14)")+"'>"+d+(sp?" ✨":"")+"</span>"}
+ html+="</div>"+(notes.length?"<p style='margin:14px 0 0;font-weight:700'>✨ Special this month: "+notes.join(" · ")+"</p>":"<p style='margin:14px 0 0'>A calm month — one small step every day.</p>");
+ box.innerHTML=html;
+}
+for(var m=0;m<12;m++){(function(m){var b=document.createElement("button");b.className="mbtn";b.textContent=new Date(year,m,1).toLocaleString(undefined,{month:"short"})+" "+themes[m][0].split(" ")[0];b.onclick=function(){render(m)};btns.appendChild(b)})(m)}
+render(now.getMonth());
+})();</script>
+
+
+<script>
+(function(){function u(){var n=document.getElementById('giftName'),m=document.getElementById('giftMsg'),f=document.getElementById('giftFrom'),p=document.getElementById('giftProduct');
+document.getElementById('giftPrevName').textContent=n.value?('For '+n.value):'For Someone Special';
+document.getElementById('giftPrevMsg').textContent=m.value||'May your days be calm, your heart full, and your dreams closer than ever.';
+document.getElementById('giftPrevFrom').textContent=f.value?('— '+f.value):'— With love';
+document.getElementById('giftBuy').href=p.value;}
+['giftName','giftMsg','giftFrom','giftProduct'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('input',u);e.addEventListener('change',u)});u();})();
+</script>
+
+<div id="segPage" class="page-view"><div class="page-inner">
+<button class="btn main" id="segBack">← Back</button>
+<div id="segArt" style="font-size:90px;text-align:center;padding:30px"></div>
+<h2 id="segTitle"></h2><p class="sub" id="segDesc"></p>
+<p id="segPrice" style="font-weight:950;font-size:24px"></p>
+<p id="segBuy"></p>
+<h3 style="margin-top:24px">More in this category</h3><div id="segMore" class="cat-grid"></div>
+</div></div>
+
+
+
+
+
 
 
 
@@ -815,21 +852,7 @@ document.getElementById('giftBuy').href=p.value;}
 <div class="ai-input"><input id="aiText" placeholder="Type here… e.g. I run a small shop">
 <button class="btn main" id="aiSend">Ask AI</button></div>
 </div></div></div></section>
-<section id="reviews" style="padding-top:10px"><div class="wrap">
-<h2>Why Calm Tools Studio</h2><p class="sub">Simple tools, instant download, no subscription.</p>
-<div class="rev-grid">
-<article class="rev-card"><div class="stars">✓</div>
-<p>Dashboard shows income, expenses and profit in one place.</p>
-<div class="rev-who"><span class="rev-ava" style="background:#0e7c7b">S</span><span><b>Bookkeeping dashboard</b><span>Bookkeeping Kit</span></span></div></article>
-<article class="rev-card"><div class="stars">✓</div>
-<p>A simple habit tracker you can actually use every day.</p>
-<div class="rev-who"><span class="rev-ava" style="background:#ff5d73">P</span><span><b>Habit + budget pages</b><span>Habit + Budget Planner</span></span></div></article>
-<article class="rev-card"><div class="stars">✓</div>
-<p>Invoices, expenses and profit — calculated automatically.</p>
-<div class="rev-who"><span class="rev-ava" style="background:#6d28d9">F</span><span><b>Instant download</b><span>Bookkeeping Kit</span></span></div></article>
-</div>
-<div class="rev-summary"><span>⭐ Calm Tools Studio</span><span>⬇️ Instant download</span><span>🔁 Free updates</span><span>🌍 Works worldwide</span></div>
-</div></section>
+
 
 
 <section style="padding-top:10px"><div class="wrap"><div class="news">
@@ -843,19 +866,8 @@ document.getElementById('giftBuy').href=p.value;}
 <a class="chip" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.pinterest.com/pin/create/button/?description=Calm%20Tools%20Studio%20-%20digital%20templates">📌 Save on Pinterest</a>
 </div></div></div></section>
 
-<section id="notify" style="padding-top:10px"><div class="wrap"><div class="push-box">
-<h2>🔔 Get notified on your phone / computer</h2>
-<p>New product or offer? Join the email list above and we will send the news to you.</p>
-<div class="push-steps"><span>1️⃣ Tap the button</span><span>2️⃣ Allow notifications</span><span>3️⃣ New product = instant alert</span></div>
-<button class="btn main" id="pushBtn">🔔 Get notified</button>
-<p id="pushMsg" style="font-weight:900"></p>
-</div></div></section>
-<section id="faq" style="padding-top:20px"><div class="wrap">
-<h2>Quick questions</h2><p class="sub"></p>
-<details open><summary>How do I get my template?</summary><p>Instant download after checkout. Nothing ships physically.</p></details>
-<details open><summary>What do I need?</summary><p>Excel or Google Sheets for the kit; a PDF reader for the planner.</p></details>
-<details open><summary>Is this tax advice?</summary><p>No — record-keeping templates only, not tax or accounting advice.</p></details>
-</div></section>
+
+
 
 
 
