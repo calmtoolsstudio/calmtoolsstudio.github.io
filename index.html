@@ -1370,4 +1370,5 @@ document.getElementById("segBack").addEventListener("click",function(){document.
 render();setInterval(function(){items.sort(function(){return Math.random()-.5});render()},6000);
 })();
 </script>
-<script>document.addEventListener('click',function(e){var p=document.querySelector('.bell-panel,#bellPanel,.notif-panel');var b=document.getElementById('bellBtn');if(p&&b&&!p.contains(e.target)&&!b.contains(e.target)){p.style.display='none'}},true);</script></body></html>
+<script>document.addEventListener('click',function(e){var p=document.querySelector('.bell-panel,#bellPanel,.notif-panel');var b=document.getElementById('bellBtn');if(p&&b&&!p.contains(e.target)&&!b.contains(e.target)){p.style.display='none'}},true);</script><script>document.addEventListener("contextmenu",function(e){e.preventDefault()});document.addEventListener("dragstart",function(e){if(e.target.tagName==="IMG")e.preventDefault()});document.addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&["s","u","p"].indexOf(e.key.toLowerCase())>-1)e.preventDefault()});</script>
+</body></html>
