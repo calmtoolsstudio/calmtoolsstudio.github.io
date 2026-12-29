@@ -1275,7 +1275,7 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
   else if(t.indexOf("print")>-1||t.indexOf("tablet")>-1||t.indexOf("pdf")>-1)a="The planner is a <b>7-page PDF</b>. Print at home on A4/Letter or write on a tablet.";
   else if(t.indexOf("pay")>-1||t.indexOf("paypal")>-1||t.indexOf("card")>-1)a="Payment is safe on <b>Gumroad or Ko-fi checkout</b>. Tap a Buy button and pay there; this site never takes your card.";
   else if(t.indexOf("hi")===0||t.indexOf("hello")>-1||t.indexOf("hey")>-1)a="Hi! Ask me about <b>business money</b>, <b>habits</b>, <b>budget</b>, prices or the discount code.";
-  else a="I can help with <b>products, prices, payment problems, refunds, downloads, gifts, coupons and our stores</b>. Tell me a little more and I will guide you.";
+  else a="I can help with <b>products, prices, payment problems, refunds, downloads, gifts, coupons and our stores</b>. Tell me your problem in one line — payment, download, refund, gift or price — and I will give you the exact next step.";
   if(["english","español","espanol","spanish","français","francais","french","deutsch","german","português","portugues","portuguese","japanese","日本語","japan","hindi","hinglish"].some(function(w){return t.indexOf(w)>-1})){var ch=document.getElementById("aiChips");if(ch)ch.style.display="flex";var lb=document.getElementById("langBtns");if(lb)lb.style.display="none"}
   var me=document.createElement("div");me.className="ai-msg me";me.textContent=q;chat.appendChild(me);
   var w=document.createElement("div");w.className="ai-msg";w.innerHTML=a;chat.appendChild(w);w.scrollIntoView({behavior:"smooth",block:"nearest"});}
