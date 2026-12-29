@@ -1272,8 +1272,8 @@ document.getElementById('giftBuy').href=p.value;}
 <script>
 (function(){var amt=25,box=document.getElementById("couponAmt");if(!box)return;
 box.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;amt=b.dataset.amt;[].forEach.call(box.children,function(x){x.classList.toggle("sel",x===b)});document.getElementById("couponBuy").textContent="Buy US$"+amt+" coupon";document.getElementById("ticketAmt").textContent="US$"+amt;});
-document.getElementById("couponBuy").onclick=function(){document.getElementById("couponBuyMsg").textContent="US$"+amt+" coupon checkout opens on Gumroad / Ko-fi. Your code arrives by email.";};
-document.getElementById("redeemBtn").onclick=function(){var c=document.getElementById("redeemCode").value.trim().toUpperCase(),m=document.getElementById("redeemMsg");if(!c){m.textContent="Please enter your coupon code first.";return;}m.textContent=(c==="CALM10")?"✅ Code accepted: use it at Gumroad checkout.":"Use this code at Gumroad checkout — "+c;};
+document.getElementById("couponBuy").onclick=function(){document.getElementById("couponBuyMsg").textContent="Opening Gumroad checkout for US$"+amt+" coupon...";window.open("https://calmtoolsstudio.gumroad.com","_blank");};
+document.getElementById("redeemBtn").onclick=function(){var c=document.getElementById("redeemCode").value.trim().toUpperCase(),m=document.getElementById("redeemMsg");if(!c){m.textContent="Please enter your coupon code first.";return;}m.textContent=(c==="WELCOME20")?"✅ WELCOME20 accepted: 20% off at Gumroad checkout until 6 January 2027.":"❌ This code is not valid. Check the spelling or use WELCOME20 at Gumroad.";};
 document.getElementById("balBtn").onclick=function(){var c=document.getElementById("balCode").value.trim(),e=document.getElementById("balEmail").value.trim(),m=document.getElementById("balMsg");if(!c||!e){m.textContent="Please enter both your coupon code and email.";return;}m.textContent="Your remaining balance and expiry will show here after purchase.";};
 })();
 </script>
