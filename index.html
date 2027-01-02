@@ -329,7 +329,7 @@ button{color:#17202b}
 .bell-btn{width:52px;height:52px;border-radius:50%;border:3px solid #17202b;background:#f5c044;font-size:24px;cursor:pointer;box-shadow:4px 4px 0 #17202b;position:relative}
 .bell-btn:hover{animation:wiggle .5s ease-in-out infinite}
 .bell-count{position:absolute;top:-8px;right:-8px;background:#f26076;color:#fff;border:3px solid #17202b;border-radius:50%;width:27px;height:27px;font-size:14px;font-weight:950;display:grid;place-items:center}
-.notif-panel{position:absolute;right:0;top:64px;width:330px;max-width:86vw;background:#fff;border:3px solid #17202b;border-radius:22px;box-shadow:8px 8px 0 #17202b;padding:20px;display:none;z-index:80;color:#17202b}
+.notif-panel{position:absolute;right:0;top:120px;width:330px;max-width:86vw;background:#fff;border:3px solid #17202b;border-radius:22px;box-shadow:8px 8px 0 #17202b;padding:20px;display:none;z-index:9999;color:#17202b}
 .notif-panel.open{display:block;animation:popSafe .35s ease}
 .notif-panel h4{margin-bottom:12px}
 .notif-item{border-top:2px dashed #ddd;padding:11px 0;font-weight:650;font-size:14.5px}
@@ -748,7 +748,7 @@ footer{text-align:center!important}
 <div class="coupon-amt" id="couponAmt"><button data-amt="10">US$10</button><button data-amt="25" class="sel">US$25</button><button data-amt="50">US$50</button></div>
 <button class="btn main" id="couponBuy" style="width:100%">Buy US$25 coupon</button><p class="coupon-msg" id="couponBuyMsg"></p></div>
 <div class="coupon-card"><h3>🎁 Redeem a coupon</h3><p>Got a code? Type it here, then use the same code at Gumroad / Ko-fi checkout — discount applies instantly.</p>
-<input id="redeemCode" placeholder="Enter coupon code · try WELCOME20"><button class="btn main" id="redeemBtn" style="width:100%">Redeem coupon</button><p class="coupon-msg" id="redeemMsg"></p></div>
+<input id="redeemCode" placeholder="Try WELCOME20"><button class="btn main" id="redeemBtn" style="width:100%">Redeem coupon</button><p class="coupon-msg" id="redeemMsg"></p></div>
 <div class="coupon-card"><h3>💰 Check coupon balance</h3><p>Enter your coupon code and the email it was sent to. We show the remaining balance and expiry.</p>
 <input id="balCode" placeholder="Coupon code"><input id="balEmail" type="email" placeholder="Your email address"><button class="btn main" id="balBtn" style="width:100%">Check balance</button><p class="coupon-msg" id="balMsg"></p></div>
 </div>
