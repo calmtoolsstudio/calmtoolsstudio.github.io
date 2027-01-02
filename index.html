@@ -89,7 +89,7 @@ footer{background:#141414;color:#fff;padding:44px 0;text-align:center}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .dash{background:#fff;border:3px solid #141414;border-radius:28px;padding:28px;box-shadow:10px 10px 0 #141414;transform:rotate(1.5deg);transition:transform .35s cubic-bezier(.34,1.4,.64,1);position:relative}
 .dash:hover{transform:rotate(0) translateY(-6px)}
-.dash:before{content:"LIVE PREVIEW";position:absolute;top:-16px;right:24px;background:#ff5d73;color:#fff;font-weight:950;font-size:12px;letter-spacing:.1em;padding:7px 14px;border:3px solid #141414;border-radius:999px;transform:rotate(3deg)}
+.dash:before{content:"SAMPLE PREVIEW";position:absolute;top:-16px;right:24px;background:#ff5d73;color:#fff;font-weight:950;font-size:12px;letter-spacing:.1em;padding:7px 14px;border:3px solid #141414;border-radius:999px;transform:rotate(3deg)}
 .dash h3{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#555}
 .dash .kpis{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
 .dash .kpi{border:2.5px solid #141414;border-radius:16px;padding:15px}
@@ -560,6 +560,7 @@ footer{text-align:center!important}
 <span class="notif-item" style="display:block">🎁 New tools and offers in the email section</span>
 </span></span><span class="cur-bar"><button class="cur-btn active" data-cur="USD">US$</button><button class="cur-btn" data-cur="EUR">€</button><button class="cur-btn" data-cur="GBP">£</button></span><a href="#products">Products</a><a href="#stores">Stores</a><a href="#faq">FAQ</a></div>
 </div></nav>
+<div style="background:#17202b;color:#fff;text-align:center;padding:12px 14px;font-weight:800;font-size:15px">🔒 Secure checkout on Gumroad / Ko-fi / Payhip &nbsp;·&nbsp; ⬇️ Instant download &nbsp;·&nbsp; 💳 PayPal &amp; card &nbsp;·&nbsp; 🚫 No subscription</div>
 
 <a href="https://calmtoolsstudio.gumroad.com/l/calm-money-bundle/WELCOME20" target="_blank" rel="noopener" style="display:block;background:linear-gradient(90deg,#17202b,#4a1230,#17202b);color:#fff;text-align:center;padding:13px 16px;font-weight:900;font-size:17px;text-decoration:none">✨ Start 2027 calm — <span style="color:#f5c044">20% OFF</span> your first order with <span style="background:#f5c044;color:#17202b;padding:2px 12px;border-radius:999px">WELCOME20</span> · Ends in <span id="offerTimer" style="color:#ff9ec4">…</span> → Tap, discount auto-applies</a><script>(function(){var end=new Date("2027-01-06T23:59:59");function tick(){var d=end-new Date();var el=document.getElementById("offerTimer");if(!el)return;if(d<0){el.textContent="ended";return}var days=Math.floor(d/864e5),h=Math.floor(d/36e5)%24,m=Math.floor(d/6e4)%60,sec=Math.floor(d/1e3)%60;el.textContent=days+"d "+h+"h "+m+"m "+sec+"s"}tick();setInterval(tick,1000)})();</script>
 <header class="hero"><div class="wrap"><div class="hero-grid"><div>
@@ -809,6 +810,9 @@ footer{text-align:center!important}
 <h2>Quick questions</h2><p class="sub"></p>
 <details open><summary>How do I get my template?</summary><p>Instant download after checkout. Nothing ships physically.</p></details>
 <details open><summary>What do I need?</summary><p>Excel or Google Sheets for the kit; a PDF reader for the planner.</p></details>
+<details open><summary>How do I pay? Is checkout secure?</summary><p>Payment happens on Gumroad, Ko-fi or Payhip secure checkout with PayPal or card. Your card details never touch this website.</p></details>
+<details open><summary>Can I use the files for my business?</summary><p>Yes, for your own personal or business use. Please do not resell, share or redistribute the files themselves.</p></details>
+<details open><summary>What if the file is wrong or payment gets stuck?</summary><p>Message us with your order email, store name, amount and date. If the file is wrong or broken we will fix or replace it. A verified stuck payment gets a one-time coupon for the same amount, valid for 1 week.</p></details>
 <details open><summary>Is this tax advice?</summary><p>No — record-keeping templates only, not tax or accounting advice.</p></details>
 </div></section>
 
@@ -1232,7 +1236,7 @@ document.getElementById('giftBuy').href=p.value;}
  function renderVisitors(){var s=String(visitors).padStart(5,"0");
    document.querySelectorAll("#visitorDigits span").forEach(function(d,i){d.textContent=s[i]||"0"});}
  renderVisitors();
- setInterval(function(){visitors+=Math.floor(Math.random()*3);renderVisitors()},4000);
+ 
  // cart reminder like Amazon/Flipkart (demo)
  var cartReminded=false;
  document.querySelectorAll(".add-cart").forEach(function(b){b.addEventListener("click",function(){
