@@ -1347,7 +1347,7 @@ document.getElementById("balBtn").onclick=function(){var c=document.getElementBy
  if(lb)lb.addEventListener("click",function(){modal.classList.add("open")});
  if(lc)lc.addEventListener("click",function(){modal.classList.remove("open")});
  if(modal)modal.addEventListener("click",function(e){if(e.target===modal)modal.classList.remove("open")});
- if(lg)lg.addEventListener("click",function(){var n=document.getElementById("loginName").value.trim()||"Friend";lb.textContent="\u{1F464} Hi, "+n;modal.classList.remove("open")});
+ if(lg)lg.addEventListener("click",function(){var n=document.getElementById("loginName").value.trim();var e=document.getElementById("loginEmail").value.trim();if(!n||e.indexOf("@")<1){alert("Please enter your name and a valid email.");return;}lb.textContent="\u{1F464} Hi, "+n;modal.classList.remove("open")});
  var bell=fresh("bellBtn"),panel=document.getElementById("notifPanel");
  if(bell&&panel)bell.addEventListener("click",function(){panel.classList.toggle("open");var c=document.getElementById("bellCount");if(c)c.style.display="none"});
  var rates={USD:["US$",1],EUR:["\u20AC",0.92],GBP:["\u00A3",0.79]};
